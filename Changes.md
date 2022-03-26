@@ -1,7 +1,8 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
-** March 2022 **
-* Added *discard_changes_before* so we can pretend that items moved back to the backlog hadn't actually started. Doing this is a poor practice but it's frequently requested. If you do use then then also add the *discarded_changes_report* so you can see how this impacted any metrics you generate.
+# March 2022
+
+* Added *discard_changes_before* so we can pretend that items moved back to the backlog hadn't actually started. If you do use then then also add the *discarded_changes_report* so you can see how this impacted any metrics you generate. _Allowing items to move back to the backlog after being started is a poor practice as it hides the reality of what's been done. Think carefully before allowing that or using this feature._
 * Changed quality notes to use tables instead of bullets for improved readability
 * Improved the error messages in the case where we can't determine what status-category a particular status belongs to.
 * Started tracking changes here
