@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # March 2022
 
+* Changed the API we use to collect statuses so in theory, you won't have to add status_categories_mappings to the config anymore.
 * Support for incremental downloads so we're only pulling those items that have changed, rather than all items in the system.
 * Changed how issues are stored in the target directory. We now store them as individual files rather than in the groupings that JIRA had originally returned. Done to support incremental downloads.
 * Added *discard_changes_before* so we can pretend that items moved back to the backlog hadn't actually started. If you do use then then also add the *discarded_changes_report* so you can see how this impacted any metrics you generate. _Allowing items to move back to the backlog after being started is a poor practice as it hides the reality of what's been done. Think carefully before allowing that or using this feature._
