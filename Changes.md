@@ -1,5 +1,9 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# April 2022
+
+* When we're pulling configuration information, if the board is "scrum" then we also download sprint data.
+
 # March 2022
 
 * Changed the API we use to collect statuses so in theory, you won't have to add status_categories_mappings to the config anymore.
