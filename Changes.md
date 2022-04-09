@@ -2,6 +2,8 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # April 2022
 
+* Table headers are now "sticky" which means they'll stay on screen as you scroll. Requires newer browsers.
+* Fixed bug in the cycletime scatterplot where the 85% lines could be incorrectly placed.
 * Fixed bug where the html_report was requiring a board id even in cases where it wasn't ambiguous.
 * jql has been reintroduced as an option on the download element so you aren't limited to project_name and filter_name.
 * A debug message has been added to the downloader to make it more obvious how many more issues there are to pull.
