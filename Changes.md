@@ -2,6 +2,8 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # April 2022
 
+* New chart: Dependency Chart to show all the links between issues
+* New chart: Story Point Accuracy to compare story point estimates to actual measured cycle times.
 * Table headers are now "sticky" which means they'll stay on screen as you scroll. Requires newer browsers.
 * Fixed bug in the cycletime scatterplot where the 85% lines could be incorrectly placed.
 * Fixed bug where the html_report was requiring a board id even in cases where it wasn't ambiguous.
