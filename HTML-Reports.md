@@ -118,6 +118,8 @@ Jira gives you the ability to link issues. So you can say that one issue depends
 dependency_chart
 ```
 
+Note that this requires graphviz to be installed. See the [GraphViz](https://graphviz.org/download/) website for installation instructions.
+
 You can customize this chart with a bit of code
 
 **Customizing the issue boxes**
