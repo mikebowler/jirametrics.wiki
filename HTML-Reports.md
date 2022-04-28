@@ -168,8 +168,6 @@ dependency_chart do
       # arrows at both ends
       rules.merge_bidirectional keep: 'outward'
       rules.use_bidirectional_arrows
-    else
-      puts link.name
     end
   end
 end
