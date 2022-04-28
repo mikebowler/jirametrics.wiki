@@ -58,9 +58,20 @@ For each day in the period, how many items are blocked (Flagged in Jira terms) o
 
 This chart shows how many items are expedited and how long they've been that way. This chart takes a parameter, which is the name of the Priority that defines "expedited".
 
-## Sprint Turndown
+## Sprint Burndown
 
-Displays all the sprint turndowns that happened during this period.
+Displays all the sprint burndowns that happened during this period. By default, this renders two charts - the top one is burndown by story points and the bottom one is burndown by story count. If you only want one or the other then you can customize that.
+
+```ruby
+# Generate both burndowns
+sprint_burndown
+
+# Generate only the story point burndown
+sprint_burndown :points_only
+
+# Generate only the story count burndown
+sprint_burndown :counts_only
+```
 
 ## Story Point Accuracy Chart
 
