@@ -32,31 +32,58 @@ end
 
 Plots the cycle time (y axis) against the date that the work completed (x axis).
 
+```ruby
+cycletime_scatterplot
+```
 ## Cycletime Histogram
 
 Plots the distribution of cycle times. How many times did something complete in three days?
 
 By looking at the histogram, we can see groupings of different types of work and we can also tell how predictable the work is by how much the cycle times cluster together.
 
+```ruby
+cycletime_histogram
+```
+
 ## Throughput Chart
 
 A line chart showing how many items completed each week (Monday to Sunday)
+
+```ruby
+throughput_chart
+```
 
 ## Aging Work in Progress Chart
 
 For items that have started but not finished, what column are they currently in and how old are they?
 
+```ruby
+aging_work_in_progress_chart
+```
+
 ## Total WIP Over Time Chart
 
 For each day in the period, how many items were in progress? Items are colour coded based on how long they've been in progress.
+
+```ruby
+total_wip_over_time_chart
+```
 
 ## Blocked / Stalled Chart
 
 For each day in the period, how many items are blocked (Flagged in Jira terms) or stalled (no status changes in the last five days)?
 
+```ruby
+blocked_stalled_chart
+```
+
 ## Expedited chart
 
 This chart shows how many items are expedited and how long they've been that way. This chart takes a parameter, which is the name of the Priority that defines "expedited".
+
+```ruby
+expedited_chart 'Critical'
+```
 
 ## Sprint Burndown
 
@@ -79,9 +106,17 @@ Graphs story point estimates (y axis) against the actual cycle time of the item.
 
 _Spoiler: There is never any correlation between the two, which begs the question "why we even do story point estimates if they're never accurate?"_
 
+```ruby
+story_point_accuracy_chart
+```
+
 ## Dependency Chart
 
 Jira gives you the ability to link issues. So you can say that one issue depends on another or one blocks another. This visualizes all of those relationships.
+
+```ruby
+dependency_chart
+```
 
 You can customize this chart with a bit of code
 
