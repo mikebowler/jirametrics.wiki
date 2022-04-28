@@ -2,6 +2,8 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # April 2022
 
+* Speed improvement for incremental downloads.
+* Fixed exception when timezone_offset wasn't specified
 * New chart: Dependency Chart to show all the links between issues. This requires that graphviz be installed. See docs.
 * New chart: Story Point Accuracy to compare story point estimates to actual measured cycle times.
 * Fixed bug where both burndowns were always being displayed regardless of which option was specified.
