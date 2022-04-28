@@ -6,10 +6,6 @@ A html report declaration inside a project might look something like this. Docum
 file do
   file_suffix '.html'
 
-  issues.reject! do |issue|
-    %w[Sub-task Epic].include? issue.type
-  end
-
   html_report do
     # Define the start and end times for all calculations
     cycletime do
@@ -28,6 +24,107 @@ file do
     sprint_burndown
     story_point_accuracy_chart
     dependency_chart
+  end
+end
+```
+
+## Cycletime Scatterplot
+
+Plots the cycle time (y axis) against the date that the work completed (x axis).
+
+## Cycletime Histogram
+
+Plots the distribution of cycle times. How many times did something complete in three days?
+
+By looking at the histogram, we can see groupings of different types of work and we can also tell how predictable the work is by how much the cycle times cluster together.
+
+## Throughput Chart
+
+A line chart showing how many items completed each week (Monday to Sunday)
+
+## Aging Work in Progress Chart
+
+For items that have started but not finished, what column are they currently in and how old are they?
+
+## Total WIP Over Time Chart
+
+For each day in the period, how many items were in progress? Items are colour coded based on how long they've been in progress.
+
+## Blocked / Stalled Chart
+
+For each day in the period, how many items are blocked (Flagged in Jira terms) or stalled (no status changes in the last five days)?
+
+## Expedited chart
+
+This chart shows how many items are expedited and how long they've been that way. This chart takes a parameter, which is the name of the Priority that defines "expedited".
+
+## Sprint Turndown
+
+Displays all the sprint turndowns that happened during this period.
+
+## Story Point Accuracy Chart
+
+Graphs story point estimates (y axis) against the actual cycle time of the item. Only completed items are graphed. It's useful to be able to see how much correlation there is between the estimates and the actual time it took.
+
+_Spoiler: There is never any correlation between the two, which begs the question "why we even do story point estimates if they're never accurate?"_
+
+## Dependency Chart
+
+Jira gives you the ability to link issues. So you can say that one issue depends on another or one blocks another. This visualizes all of those relationships.
+
+You can customize this chart with a bit of code
+
+**Customizing the issue boxes**
+
+```ruby
+dependency_chart do
+  # Set custom colours based on the type of the object.
+  # Note that this sample just uses the same colour scheme
+  # that you get by default so you'll probably want to change
+  # the colour values if you're using this.
+  issue_rules do |issue, rules|
+    rules.color = case issue.type
+    when 'Story'
+      '#90EE90'
+    when 'Task'
+      '#87CEFA'
+    when 'Bug', 'Defect'
+      '#ffdab9'
+    when 'Epic'
+      '#fafad2'
+    else
+      '#dcdcdc'
+    end
+
+    # Ignore sub tasks
+    rules.ignore if issue_type == 'Sub-task'
+  end
+end
+```
+
+**Customizing the links between issues**
+
+```ruby
+dependency_chart do
+  link_rules do |link, rules|
+    case link.name
+    when 'Cloners'
+      # We don't want to see any clone links at all.
+      rules.ignore
+    when 'Blocks'
+      # For blocks, by default Jira will have links going both
+      # ways and we want them only going one way. Also make the
+      # link red.
+      rules.merge_bidirectional keep: 'outward'
+      rules.line_color = 'red'
+    when 'Sync'
+      # For sync, also only show one link but this time put 
+      # arrows at both ends
+      rules.merge_bidirectional keep: 'outward'
+      rules.use_bidirectional_arrows
+    else
+      puts link.name
+    end
   end
 end
 ```
