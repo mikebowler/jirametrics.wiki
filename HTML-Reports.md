@@ -55,6 +55,16 @@ throughput_chart
 
 By default, this graphs all data points in the same curve. If you want to split the data apart into multiple curves then use the grouping rules.
 
+Rules options
+
+| Rule | Description |
+|:--------|:-------:|
+| label|The name used for the group |
+| color |The color used for the group |
+| ignore |Discard this item from the dataset |
+
+Example
+
 ```ruby
 throughput_chart do
   grouping_rules do |issue, rules|
@@ -64,6 +74,9 @@ throughput_chart do
     if issue.type == 'Story'
       # Set the colour of stories to be green
       rules.color = 'green'
+    else issue.type == 'Spike'
+      # Ignore spikes
+      rules.ignore
     else
       rules.color = 'yellow'
     end
@@ -142,6 +155,15 @@ You can customize this chart with a bit of code
 
 **Customizing the issue boxes**
 
+Rules options
+
+| Rule | Description |
+|:--------|:-------:|
+| color |The color used for the group |
+| ignore |Discard this item from the dataset |
+
+Example
+
 ```ruby
 dependency_chart do
   # Set custom colours based on the type of the object.
@@ -169,6 +191,15 @@ end
 ```
 
 **Customizing the links between issues**
+
+Rules
+
+| Rule | Description |
+|:--------|:-------:|
+| line_color |The color used for the group |
+| ignore |Discard this item from the dataset |
+| merge_bidirectional keep: 'outward' | If there are bidirectional links (ie A depends on B and B also depends on A) then only draw one of the two lines |
+| use_bidirectional_arrows | If there are bidirectional links then display an arrow at both ends of the line. |
 
 ```ruby
 dependency_chart do
