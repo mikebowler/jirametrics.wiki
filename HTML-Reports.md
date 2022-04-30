@@ -58,7 +58,7 @@ By default, this graphs all data points in the same curve. If you want to split 
 Rules options
 
 | Rule | Description |
-|:--------|:-------:|
+|:--------|:-------|
 | label|The name used for the group |
 | color |The color used for the group |
 | ignore |Discard this item from the dataset |
@@ -158,7 +158,7 @@ You can customize this chart with a bit of code
 Rules options
 
 | Rule | Description |
-|:--------|:-------:|
+|:--------|:-------|
 | color |The color used for the group |
 | ignore |Discard this item from the dataset |
 
@@ -195,7 +195,7 @@ end
 Rules
 
 | Rule | Description |
-|:--------|:-------:|
+|:--------|:-------|
 | line_color |The color used for the group |
 | ignore |Discard this item from the dataset |
 | merge_bidirectional keep: 'outward' | If there are bidirectional links (ie A depends on B and B also depends on A) then only draw one of the two lines |
