@@ -53,6 +53,24 @@ A line chart showing how many items completed each week (Monday to Sunday)
 throughput_chart
 ```
 
+By default, this graphs all data points in the same curve. If you want to split the data apart into multiple curves then use the grouping rules.
+
+```ruby
+throughput_chart do
+  grouping_rules do |issue, rules|
+    # Put all data into groups by type. Use the name of the
+    # type as the label for the group
+    rules.label = issue.type
+    if issue.type == 'Story'
+      # Set the colour of stories to be green
+      rules.color = 'green'
+    else
+      rules.color = 'yellow'
+    end
+  end
+end
+```
+
 ## Aging Work in Progress Chart
 
 For items that have started but not finished, what column are they currently in and how old are they?
