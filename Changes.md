@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # April 2022
 
+* Throughput Chart now supports grouping rules
 * Speed improvement for incremental downloads.
 * Fixed exception when timezone_offset wasn't specified
 * New chart: Dependency Chart to show all the links between issues. This requires that graphviz be installed. See docs.
