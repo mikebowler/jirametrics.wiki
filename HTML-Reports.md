@@ -1,6 +1,6 @@
 The exporter can generate a variety of reports to visualize different metrics from the data.
 
-A html report declaration inside a project might look something like this. Documentation is sparse at the moment but most of the charts are fairly self explanatory. Try them and see what you like.
+A html report declaration inside a project might look something like this. Documentation still needs work but most of the charts are fairly self explanatory. Try them and see what you like.
 
 ```ruby
 file do
