@@ -35,6 +35,17 @@ Plots the cycle time (y axis) against the date that the work completed (x axis).
 ```ruby
 cycletime_scatterplot
 ```
+
+This chart supports the same grouping rules as Throughput Chart. See that chart for an example..
+
+Rules options
+
+| Rule | Description |
+|:--------|:-------|
+| label|The name used for the group |
+| color |The color used for the group |
+| ignore |Discard this item from the dataset |
+
 ## Cycletime Histogram
 
 Plots the distribution of cycle times. How many times did something complete in three days?
@@ -53,7 +64,7 @@ A line chart showing how many items completed each week (Monday to Sunday)
 throughput_chart
 ```
 
-By default, this graphs all data points in the same curve. If you want to split the data apart into multiple curves then use the grouping rules.
+By default, this splits data across issue types and also shows a totals line.
 
 Rules options
 
