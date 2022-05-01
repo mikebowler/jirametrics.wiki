@@ -113,6 +113,16 @@ For items that have started but not finished, what column are they currently in 
 aging_work_in_progress_chart
 ```
 
+This chart supports the same grouping rules as Throughput Chart. See that chart for an example..
+
+Rules options
+
+| Rule | Description |
+|:--------|:-------|
+| label|The name used for the group |
+| color |The color used for the group |
+| ignore |Discard this item from the dataset |
+
 ## Total WIP Over Time Chart
 
 For each day in the period, how many items were in progress? Items are colour coded based on how long they've been in progress.
