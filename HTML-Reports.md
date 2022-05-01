@@ -56,6 +56,16 @@ By looking at the histogram, we can see groupings of different types of work and
 cycletime_histogram
 ```
 
+This chart supports the same grouping rules as Throughput Chart. See that chart for an example..
+
+Rules options
+
+| Rule | Description |
+|:--------|:-------|
+| label|The name used for the group |
+| color |The color used for the group |
+| ignore |Discard this item from the dataset |
+
 ## Throughput Chart
 
 A line chart showing how many items completed each week (Monday to Sunday)
