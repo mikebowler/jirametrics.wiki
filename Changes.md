@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # May 2022
 
+* Comments now get included in changes which means that the stalled report will now take comments into account
 * Cycletime Scatterplot, Cycletime Histogram, and Aging Work in Progress charts now all support the same grouping rules that are in Throughput Chart.
 * Throughput Chart now defaults to splitting data by issue type and also displaying a total line. It's still configurable with grouping rules if you want the old behaviour.
 
