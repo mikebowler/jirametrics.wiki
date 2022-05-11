@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # May 2022
 
+* Issue.status now returns a Status object rather than a string.
 * Dependency Chart: Labels for issues can now be overridden in rules
 * Comments now get included in changes which means that the stalled report will now take comments into account
 * Cycletime Scatterplot, Cycletime Histogram, and Aging Work in Progress charts now all support the same grouping rules that are in Throughput Chart.
