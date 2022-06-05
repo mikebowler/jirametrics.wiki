@@ -46,6 +46,9 @@ Rules options
 | color |The color used for the group |
 | ignore |Discard this item from the dataset |
 
+<img width="1224" alt="scatterplot" src="https://user-images.githubusercontent.com/1743195/172074171-a94fd773-23ad-4aa3-af5b-2bc6bdc0abb4.png">
+
+
 ## Cycletime Histogram
 
 Plots the distribution of cycle times. How many times did something complete in three days?
@@ -65,6 +68,8 @@ Rules options
 | label|The name used for the group |
 | color |The color used for the group |
 | ignore |Discard this item from the dataset |
+
+<img width="1224" alt="histogram" src="https://user-images.githubusercontent.com/1743195/172074191-d07480f7-49d3-413e-a9e5-bf9cc95449e5.png">
 
 ## Throughput Chart
 
@@ -104,6 +109,8 @@ throughput_chart do
   end
 end
 ```
+
+<img width="1224" alt="throughput" src="https://user-images.githubusercontent.com/1743195/172074204-adcd5850-2d00-4be4-b0e7-fbc50270abaa.png">
 
 ## Aging Work in Progress Chart
 
