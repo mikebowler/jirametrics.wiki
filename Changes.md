@@ -1,5 +1,10 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# July 2022
+
+* Issue.stalled_on_date? will now look across subtasks (if present) to see if there was activity on those.
+* Downloader now relies on the status category of 'Done' rather than checking the resolved field. Turns out that it's not mandatory to use resolved and for some projects that meant the downloader was pulling down massive amounts of data every time.
+
 # May 2022
 
 * Issue.status now returns a Status object rather than a string.
