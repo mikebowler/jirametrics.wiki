@@ -36,8 +36,6 @@ Plots the cycle time (y axis) against the date that the work completed (x axis).
 cycletime_scatterplot
 ```
 
-This chart supports the same grouping rules as Throughput Chart. See that chart for an example..
-
 Rules options
 
 | Rule | Description |
@@ -48,6 +46,26 @@ Rules options
 
 <img width="1224" alt="scatterplot" src="https://user-images.githubusercontent.com/1743195/172074171-a94fd773-23ad-4aa3-af5b-2bc6bdc0abb4.png">
 
+Example
+
+```ruby
+cycletime_scatterplot do
+  grouping_rules do |issue, rules|
+    # Put all data into groups by type. Use the name of the
+    # type as the label for the group
+    rules.label = issue.type
+    if issue.type == 'Story'
+      # Set the colour of stories to be green
+      rules.color = 'green'
+    else issue.type == 'Spike'
+      # Ignore spikes
+      rules.ignore
+    else
+      rules.color = 'yellow'
+    end
+  end
+end
+```
 
 ## Cycletime Histogram
 
