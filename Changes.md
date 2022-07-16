@@ -3,7 +3,8 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 # July 2022
 
 * Added status column to aging work table
-* Throughput table can now customize the header and description
+* All charts can now customize the header and description by using header_text and description_text in their config
+* All charts can now customize which quality checks are shown. The most common use case will be to turn all checks off but you can now tweak it any way you want. Use check_data_quality_for with no parameters to disable them all.
 * Issue.stalled_on_date? will now look across subtasks (if present) to see if there was activity on those.
 * Downloader now relies on the status category of 'Done' rather than checking the resolved field. Turns out that it's not mandatory to use resolved and for some projects that meant the downloader was pulling down massive amounts of data every time.
 
