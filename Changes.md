@@ -1,5 +1,11 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# August 2022
+
+* The anonymizer would periodically blow up due to a bug in RandomWord. Put in retry logic to work around that.
+* Fixed bug where a start and stop that happened at the same time could put the stop before the start.
+* Put in a quality check to look for issues that stop before they start. There are several cases that could cause this (not just the bug above) and when it happens, the charts become a mess.
+
 # July 2022
 
 * Added status column to aging work table
