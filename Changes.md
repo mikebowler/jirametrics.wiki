@@ -2,7 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # August 2022
 
-* Added fix versions to the aging table. Also put an indicator when the current status isn't visible on the board. Both of these are helpful when trying to understand why we have some items that are as old as they are.
+* Added fix versions to the aging table. Also put an indicator when the current status isn't visible on the board. The really old work in the aging table is sometimes there because the issue is no longer visible on the kanban/scrum board and the team has therefore forgotten about it. These changes will make it more obvious when this is the case.
 * If you don't specify any of project_key, filter, or jql then we look at the configuration for the board (assuming you set exactly one) and will use the filter specified there.
 * The anonymizer would periodically blow up due to a bug in RandomWord. Put in retry logic to work around that.
 * Fixed bug where a start and stop that happened at the same time could put the stop before the start. This made several charts inaccurate - particularly the WIP charts.
