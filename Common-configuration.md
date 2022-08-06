@@ -123,6 +123,8 @@ The **rolling_date_count** indicates how many days back we're looking for files.
 
 If you specify a **board_id** then we do an extra request to Jira to query information about that board. This is neccessary if you want to work with status categories, for example.
 
+If exactly one board id is specified then it isn't necessary to specify any of project_key, filter or jql. We'll look at the configuration for that board and use it's filter. If you do specify any of those then we'll use that instead.
+
 ```ruby
 download do
   project_key 'SP'
