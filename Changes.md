@@ -2,7 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # August 2022
 
-* Added fix versions to the aging table. Also put an indicator when the current status isn't visible on the boar
+* Added fix versions to the aging table. Also put an indicator when the current status isn't visible on the board. Both of these are helpful when trying to understand why we have some items that are as old as they are.
 * If you don't specify any of project_key, filter, or jql then we look at the configuration for the board (assuming you set exactly one) and will use the filter specified there.
 * The anonymizer would periodically blow up due to a bug in RandomWord. Put in retry logic to work around that.
 * Fixed bug where a start and stop that happened at the same time could put the stop before the start.
