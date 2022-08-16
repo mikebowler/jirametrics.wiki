@@ -13,6 +13,14 @@ file do
       stop_at currently_in_status_category('Done')
     end
 
+    # If someone moves an issue back to the backlog, we can optionally pretend that it
+    # had never been started. This is a horrible practice and yet, it's extremely common.
+    # Pass a list of status names and if the issue gets moved into any one of them, we
+    # discard any history before that point. If you pass in :backlog then that expands
+    # to the full list of statuses that are configured for your Backlog column (kanban
+    # boards only)
+    discard_changes_before status_becomes: :backlog #'To Do'
+
     # All reports are below. You can order them as you wish and include or not include each.
     cycletime_scatterplot
     cycletime_histogram
