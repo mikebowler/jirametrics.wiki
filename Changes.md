@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # August 2022
 
+* Pagination wasn't working properly when there were multiple pages of sprint data. Fixed.
 * More quality checks for the story point accuracy chart.
 * Added :backlog option when checking to see if an item was moved back to the backlog
 * Added fix versions to the aging table. Also put an indicator when the current status isn't visible on the board. The really old work in the aging table is sometimes there because the issue is no longer visible on the kanban/scrum board and the team has therefore forgotten about it. These changes will make it more obvious when this is the case.
