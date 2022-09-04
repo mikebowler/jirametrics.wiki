@@ -205,6 +205,20 @@ _Spoiler: There is never any correlation between the two, which begs the questio
 story_point_accuracy_chart
 ```
 
+If you want to customize the groupings and/or colours, you can do that as below. Note that if you leave out a range then those data points just won't show up.
+
+```ruby
+story_point_accuracy_chart do
+  grouping range: 1..1, color: 'yellow'
+  grouping range: 2..3, color: '#c3c4c7'
+  grouping range: 4..6, color: '#a7aaad'
+  grouping range: 7..10, color: '#8c8f94'
+  grouping range: 11..15, color: '#787682'
+  grouping range: 16..20, color: '#646970'
+  grouping range: 21..30, color: '#3c434a'
+  grouping range: 31.., color: '#101517'
+end
+
 ## Dependency Chart
 
 Jira gives you the ability to link issues. So you can say that one issue depends on another or one blocks another. This visualizes all of those relationships.
