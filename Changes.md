@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # September 2022
 
+* Colours and ranges are now configurable on the story point estimate chart
 * Fixed an interesting bug in the downloader where Jira would occasionally not download some issues that were in a sprint but had not yet been started. Only affected Scrum boards. After updating to the latest code, the code will do one full download before resuming incrementals and this is to ensure that we've downloaded all the issues we might have missed.
 * Added summary statistics to the scrum burndown chart.
 
