@@ -218,6 +218,7 @@ story_point_accuracy_chart do
   grouping range: 21..30, color: '#3c434a'
   grouping range: 31.., color: '#101517'
 end
+```
 
 ## Dependency Chart
 
