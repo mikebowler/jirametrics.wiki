@@ -2,6 +2,9 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # September 2022
 
+* The daily WIP charts have been completely rewritten to make them easier to extend and customize. More details to come on how you can customize them in your own reports.
+* The two daily WIP charts (by age and by blocked/status) now show items that have completed but never satisfied the criteria for started. These are problematic so we're making them more visible.
+* Some of the methods to configure reports have been renamed to be more consistent. If you use the old name then you'll get a deprecated warning along with the new name to use. In general, the names of these reports have been very inconsistent so you'll see more of these consistency changes as we go forward.
 * Colours and ranges are now configurable on the story point estimate chart
 * Fixed an interesting bug in the downloader where Jira would occasionally not download some issues that were in a sprint but had not yet been started. Only affected Scrum boards. After updating to the latest code, the code will do one full download before resuming incrementals and this is to ensure that we've downloaded all the issues we might have missed.
 * Added summary statistics to the scrum burndown chart.
