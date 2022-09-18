@@ -21,16 +21,26 @@ file do
     # boards only)
     discard_changes_before status_becomes: :backlog #'To Do'
 
-    # All reports are below. You can order them as you wish and include or not include each.
+    # Reports about completed work
     cycletime_scatterplot
     cycletime_histogram
     throughput_chart
+
+    # Reports about aging work (started but not finished)
     aging_work_in_progress_chart
-    total_wip_over_time_chart
-    blocked_stalled_chart
-    expedited_chart 'Critical'
+    aging_work_bar_chart
+    aging_work_table 'Highest'
+    daily_wip_by_age_chart
+    daily_wip_by_blocked_stalled_chart
+
+    # Reports about expedited work
+    expedited_chart 'Highest'
+
+    # Scrum specific reports
     sprint_burndown
     story_point_accuracy_chart
+
+    # Visualizing dependencies
     dependency_chart
   end
 end
@@ -156,21 +166,26 @@ Rules options
 | color |The color used for the group |
 | ignore |Discard this item from the dataset |
 
-## Total WIP Over Time Chart
+## Daily WIP by Age
 
 For each day in the period, how many items were in progress? Items are colour coded based on how long they've been in progress.
 
 ```ruby
-total_wip_over_time_chart
+daily_wip_by_age_chart
 ```
 
-## Blocked / Stalled Chart
+<img width="1433" alt="Screen Shot 2022-09-18 at 10 26 13 AM" src="https://user-images.githubusercontent.com/1743195/190920651-b332cce2-e703-4b0d-9598-d53ebe6929a0.png">
+
+## Daily WIP by Blocked / Stalled
 
 For each day in the period, how many items are blocked (Flagged in Jira terms) or stalled (no status changes in the last five days)?
 
 ```ruby
-blocked_stalled_chart
+daily_wip_by_blocked_stalled_chart
 ```
+
+<img width="1433" alt="Screen Shot 2022-09-18 at 10 26 27 AM" src="https://user-images.githubusercontent.com/1743195/190920668-8c8ee505-32b6-4331-a7a0-466f4aa5c16c.png">
+
 
 ## Expedited chart
 
