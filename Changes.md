@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # September 2022
 
+* The 'items moving backwards' quality check no longer reports on items that were moved to the backlog. Those are covered in a different report
 * The daily WIP charts have been completely rewritten to make them easier to extend and customize. More details to come on how you can customize them in your own reports.
 * The two daily WIP charts (by age and by blocked/status) now show items that have completed but never satisfied the criteria for started. These are problematic so we're making them more visible.
 * Some of the methods to configure reports have been renamed to be more consistent. If you use the old name then you'll get a deprecated warning along with the new name to use. In general, the names of these reports have been very inconsistent so you'll see more of these consistency changes as we go forward.
