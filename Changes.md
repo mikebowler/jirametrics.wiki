@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # September 2022
 
+* Fixed bug where items that we created as already expedited, might not show on the expedited report.
 * Moved all quality checks to their own section at the top of the page. This will make the report more compact
 * Moved discarded report into normal data quality checks
 * Added a new quality check that will identify if subtasks are starting while the main issue is not.
