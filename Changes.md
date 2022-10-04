@@ -2,8 +2,9 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # September 2022
 
-* Moved all quality checks to their own section at the top of the page. This will make generation faster and the report more compact
+* Moved all quality checks to their own section at the top of the page. This will make the report more compact
 * Moved discarded report into normal data quality checks
+* Added a new quality check that will identify if subtasks are starting while the main issue is not.
 * The 'items moving backwards' quality check no longer reports on items that were moved to the backlog. Those are covered in a different report
 * The daily WIP charts have been completely rewritten to make them easier to extend and customize. More details to come on how you can customize them in your own reports.
 * The two daily WIP charts (by age and by blocked/status) now show items that have completed but never satisfied the criteria for started. These are problematic so we're making them more visible.
