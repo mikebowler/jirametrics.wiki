@@ -19,8 +19,7 @@ Exporter.configure do
     # All the jira specific configuration for this project is in this block. 
     # It will apply to all file sections.
     download do
-      project_key 'SP'
-      board_id 1
+      board_ids 1
     end
 
     # All the configuration for one specific output file. There may be multiple file sections.
@@ -115,22 +114,14 @@ end
 
 ## Download configuration ##
 
-If you specify one or more of **project_key**, **filter**, or **rolling_date_count** then the program will generate a JQL statement for you and will use that. If you pass in a JQL statement then it will ignore all of the previous values and use only that.
-
-It's unlikely that you would want to specify both a **project_key** and a **filter** although you can, if you really want.
+The board ids that you specify will be used to determine what issues to download.
 
 The **rolling_date_count** indicates how many days back we're looking for files. For example, if we say "rolling_date_count 90" then we're retrieving any items that have closed in the last 90 days. We always return items that are still open, regardless of date. If this field isn't specified then we retrieve all issues that have ever been in this project and that's usually undesirable.
 
-If you specify a **board_id** then we do an extra request to Jira to query information about that board. This is neccessary if you want to work with status categories, for example.
-
-If exactly one board id is specified then it isn't necessary to specify any of project_key, filter or jql. We'll look at the configuration for that board and use it's filter. If you do specify any of those then we'll use that instead.
-
 ```ruby
 download do
-  project_key 'SP'
-  filter 'filtername'
   rolling_date_count 90
-  board_id 1
+  board_ids 1
 end
 ```
 
