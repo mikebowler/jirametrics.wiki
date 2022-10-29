@@ -2,6 +2,8 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # October 2022
 
+* project_key, filter, and jql declarations under the download section no longer work. See the deprecated page for details. Specifying a board id is now enough to pull all the right issues for that board.
+* Many changes under the covers to prepare for aggregated projects, where we pull a bunch of projects together to show a common report across all of them.
 * Fixed bug where items that were already expedited on creation, might not show on the expedited report.
 
 # September 2022
