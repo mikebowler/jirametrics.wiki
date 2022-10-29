@@ -2,6 +2,10 @@ We periodically deprecate some functionality to evolve the product to a better p
 
 ***
 
+# project, filter, and jql are no longer supported in the download section
+
+This is a side effect of the fact that we need to know the board for every issue. If you really need this functionality then create a custom board in Jira that uses the filter you care about and specify that board in your config.
+
 # Boards are now a top level declaration
 
 It used to be that you would declare a board in the download section and that you would declare a cycle time directly in the html_report section and the two would be linked only by the board id.
