@@ -1,5 +1,9 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# November 2022
+
+* Fixed bug where the final line segment wasn't being drawn for an active sprint in the burndown
+
 # October 2022
 
 * project_key, filter, and jql declarations under the download section no longer work. See the deprecated page for details. Specifying a board id is now enough to pull all the right issues for that board.
