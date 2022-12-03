@@ -1,5 +1,9 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# December 2022
+
+* Aging Work Burndown now shows blocked and stalled.
+
 # November 2022
 
 * Fixed bug where the final line segment wasn't being drawn for an active sprint in the burndown
