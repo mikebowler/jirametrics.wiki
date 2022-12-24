@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # December 2022
 
+* Fixed a bug where the data could be messed up if some groupings didn't have a colour set.
 * Cleaned up the output. What goes to $stdout is now readable and the full messy log goes to a file
 * Aging Work Burndown now shows blocked and stalled.
 
