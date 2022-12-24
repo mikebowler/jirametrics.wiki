@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # December 2022
 
+* Added the canvas method on all charts so that you can override the default dimensions of any chart. Rarely needed when visualizing a single teams data but becomes valuable when visualizing multiple teams at once.
 * Fixed a bug where the data could be messed up if some groupings didn't have a colour set.
 * Cleaned up the output. What goes to $stdout is now readable and the full messy log goes to a file
 * Aging Work Burndown now shows blocked and stalled.
