@@ -49,3 +49,17 @@ end
 ```
 
 Why is this being restructured? Other than generally being cleaner, this will allow us to do things like aggregating data across multiple projects for portfolio level reports. Something that we couldn't do before.
+
+# Expedited priority names should now be specified in the board rather than in the chart
+
+It used to be that a couple of charts took a priority name as a parameter. These are all deprecated and we should specify expedited priority names in the board instead. This will allow reports that aggregate boards to work in a more reasonable way. Also, we can specify multiple priority names now.
+
+```ruby
+  board id: 2 do
+    cycletime do
+      start_at first_time_in_status_category('In Progress')
+      stop_at currently_in_status_category('Done')
+    end
+    expedited_priority_names 'Critical', 'Highest'
+  end
+```
