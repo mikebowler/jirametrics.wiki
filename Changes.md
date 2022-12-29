@@ -2,6 +2,8 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # December 2022
 
+* Aging work table now shows when the work was expedited.
+* Fixed bug in aging work table where some blocked and stalled times weren't showing properly.
 * Expedited priority names are now specified on the board, not on the individual charts. Also, you can now specify multiple different names.
 * Added the canvas method on all charts so that you can override the default dimensions of any chart. Rarely needed when visualizing a single teams data but becomes valuable when visualizing multiple teams at once.
 * Fixed a bug where the data could be messed up if some groupings didn't have a colour set.
