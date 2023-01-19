@@ -1,8 +1,8 @@
 Create a file such as "jira.config". The actual name doesn't matter at this point because the main configuration file will contain a reference to it. What goes into this file depends on the type of authentication that you use with your Jira instance.
 
-The code currently only supports two authentication mechanisms with Jira. If you're using Jira cloud then we recommend using the API Token. If you're in Jira Server then you'll have to use the cookie approach.
+The code currently supports three authentication mechanisms with Jira. There are two different access tokens supported by Jira and your instance likely supports at least one of the two. If neither works then fall back to the cookie method.
 
-# Authentication with the API Token
+# 1. Authentication with the API Token
 
 Navigate to https://id.atlassian.com/manage-profile/security/api-tokens and create an API token. Insert that token in the jira.config like this:
 
@@ -14,13 +14,24 @@ Navigate to https://id.atlassian.com/manage-profile/security/api-tokens and crea
 }
 ```
 
-Note that API Tokens only work with Jira cloud at this time. If you're using Jira Server, you're out of luck.
+Note that we've only seen API Tokens work with Jira cloud. If you're using Jira Server, move on to the next option.
 
-Theoretically you could replace the token with your password for a Jira Server installation but we don't have an environment to test that in. Let us know if you've done this and it works.
+Theoretically you could replace the token with your password for a Jira Server installation but we don't have an environment to test that in.  Even if it does work, it would be sending your password in the clear, which is a significant security exposure.
 
-# Authentication with cookies
+# 2. Authentication with a personal access key
 
-This next option is fairly ugly but it does work for Jira Server installations. This is what we usually use for Jira Server.
+Navigate to your profile in Jira and on the left menu there will be an option to manage personal access keys. If you create one then you can use this as shown.
+
+```json
+{
+  "url": "https://<your_url>",
+  "personal_access_token": "<your_personal_access_token>",
+}
+```
+
+# 3. Authentication with cookies
+
+This next option is fairly ugly and should be your last resort.
 
 Once you've logged in with your web browser, your browser will now have authentication cookies saved. If you go into the settings for your brower and copy them, this code can use those cookies for authentication. Generally Jira will set three different cookies and you need them all.
 
