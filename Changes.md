@@ -1,5 +1,9 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# January 2023
+
+* Now supports the personal access key form of authentication. Why does Jira have two different kinds of access tokens?
+
 # December 2022
 
 * Aging work table now shows when the work was expedited.
