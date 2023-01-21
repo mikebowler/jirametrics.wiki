@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # January 2023
 
+* Fixed bug where sprints weren't showing up on sprint burndown in rare cases
 * Now supports the personal access key form of authentication. Why does Jira have two different kinds of access tokens?
 
 # December 2022
