@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # January 2023
 
+* Explicitly throw exceptions if status names can't be found. The positive is that this will catch typos in confiration files more easily. The negative is that it may require more status_category_mapping declarations
 * Fixed bug where sprints weren't showing up on sprint burndown in rare cases
 * Now supports the personal access key form of authentication. Why does Jira have two different kinds of access tokens?
 
