@@ -1,5 +1,9 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# March 2023
+
+* Fixed exception in the rare case where a status that is no longer accessible to the project is still mapped to 'backlog' on a Kanban board. This is another "theoretically impossible" situation that we've now seen in a production system.
+
 # January 2023
 
 * Fixed bug where we didn't properly identify the backlog statuses in some cases
