@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # March 2023
 
+* AgingWorkBarChart will now grow the chart if there are too many issues. Previously, the chart would omit issues when too many were there and that was very misleading. It was also very hard to read when there were large numbers of issues.
 * Fixed exception in the rare case where a status that is no longer accessible to the project is still mapped to 'backlog' on a Kanban board. This is another "theoretically impossible" situation that we've now seen in a production system.
 
 # January 2023
