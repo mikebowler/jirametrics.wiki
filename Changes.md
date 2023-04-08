@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # April 2023
 
+* Fixed bug where Issue.first_time_in_or_right_of_column would fail after anonymization
 * AgingWorkBarChart now shows why an item is blocked (Flagged, status, etc) and not just that it is blocked.
 * Certain statuses can be set up as 'blocked' and will reflect as blocked on all the reports. Configuration details are with [project_config](https://github.com/mikebowler/jira-export/wiki/Common-configuration)
 
