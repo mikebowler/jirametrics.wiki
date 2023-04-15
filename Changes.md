@@ -2,6 +2,10 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # April 2023
 
+* The issue class now includes links in reasons that an item could be blocked.
+* AgingWorkBarChart now uses times rather than dates when plotting blocked and stalled, which results in more accurate data.
+* AgingWorkBarChart now displays in hover text why it's blocked. If it's blocked on a status then you'll see the status. If it's blocked on other issues, you'll see the issue ids.
+* AgingWorkBarChart stalled now shows as starting right away rather than not starting for a full five days, which had been misleading in the past.
 * Fixed bug where Issue.first_time_in_or_right_of_column would fail after anonymization
 * AgingWorkBarChart now shows why an item is blocked (Flagged, status, etc) and not just that it is blocked.
 * Certain statuses can be set up as 'blocked' and will reflect as blocked on all the reports. Configuration details are with [project_config](https://github.com/mikebowler/jira-export/wiki/Common-configuration)
