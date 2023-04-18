@@ -2,6 +2,8 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # April 2023
 
+* DailyWipByBlockedStalledChart now shows how long something has been stalled or why it's blocked.
+* Removed some methods on Issue. stalled_on_date?, blocked_by_flag?, in_blocked_status_on_date? All of these are replaced with the new logic in Issue.blocked_stalled_changes() which provides far more detailed information about each state.
 * The issue class now includes links in reasons that an item could be blocked.
 * AgingWorkBarChart now uses times rather than dates when plotting blocked and stalled, which results in more accurate data.
 * AgingWorkBarChart now displays in hover text why it's blocked. If it's blocked on a status then you'll see the status. If it's blocked on other issues, you'll see the issue ids.
