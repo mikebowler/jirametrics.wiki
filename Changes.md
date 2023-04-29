@@ -2,6 +2,8 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # April 2023
 
+* StoryPointAccuracy chart now uses size, rather than colour to indicate how many data points are at a specific spot. Also, it provides the option to see aging work in addition to completed.
+* A side effect of above, is that now the grouping tag has been disabled as it doesn't make sense anymore.
 * AgingWorkInProgressChart will now display an extra [Unmapped Statuses] column if there are any aging issues that aren't actually visible on the board. It's clearly a mistake if we have aging issues that aren't visible and this will make that more obvious.
 * DailyWipByBlockedStalledChart now shows how long something has been stalled or why it's blocked.
 * Removed some methods on Issue. stalled_on_date?, blocked_by_flag?, in_blocked_status_on_date? All of these are replaced with the new logic in Issue.blocked_stalled_changes() which provides far more detailed information about each state.
