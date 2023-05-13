@@ -1,5 +1,10 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# May 2023
+
+* Issue.blocked_percentage has been removed. We're guessing that you didn't even know it was here and won't care that it's gone. The method was incomplete, in that it didn't track all possible ways an issue could be blocked, and generally shouldn't have been there in the first place.
+* Certain statuses can be set up as 'stalled' and will reflect as stalled on all the reports. Configuration details are with [project_config](https://github.com/mikebowler/jira-export/wiki/Common-configuration)
+
 # April 2023
 
 * StoryPointAccuracy chart now uses size, rather than colour to indicate how many data points are at a specific spot. Also, it provides the option to see aging work in addition to completed.
