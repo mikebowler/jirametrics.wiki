@@ -7,6 +7,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # April 2023
 
+* StoryPointAccuracy chart now has the ability to use other types of estimates such as TShirt Sizes
 * StoryPointAccuracy chart now uses size, rather than colour to indicate how many data points are at a specific spot. Also, it provides the option to see aging work in addition to completed.
 * A side effect of above, is that now the grouping tag has been disabled as it doesn't make sense anymore.
 * AgingWorkInProgressChart will now display an extra [Unmapped Statuses] column if there are any aging issues that aren't actually visible on the board. It's clearly a mistake if we have aging issues that aren't visible and this will make that more obvious.
