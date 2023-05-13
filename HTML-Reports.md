@@ -220,6 +220,22 @@ _Spoiler: There is never any correlation between the two, which begs the questio
 story_point_accuracy_chart
 ```
 
+What if you don't use the story point field and use something custom like TShirt sizes? You can specify that with the yaxis
+
+```ruby
+story_point_accuracy_chart do
+  y_axis(sort_order: %w[Small Medium Large], label: "TShirt Sizes") do |issue, started_time|
+    issue.raw['fields']['custom_field_34']
+  end 
+end
+```
+
+| Parameters | Description |
+|:--------|:-------|
+| sort_order|All the possible options in the order you want to see them displayed. Bottom to top. |
+| label |The label you want displayed on the axis |
+| block |The code that will extract the value from the issue object. This is custom to your setup |
+
 
 ## Dependency Chart
 
