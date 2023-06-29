@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # June 2023
 
+* Added completed items to the Daily WIP by Blocked and Stalled chart. In the process, fixed a bug that had been causing miscounts in the total.
 * Fixed bug where an item could be incorrectly marked as Blocked by Status in some cases where it was actually stalled
 
 # May 2023
