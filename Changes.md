@@ -1,5 +1,9 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# June 2023
+
+* Fixed bug where an item could be incorrectly marked as Blocked by Status in some cases where it was actually stalled
+
 # May 2023
 
 * Issue.blocked_percentage has been removed. We're guessing that you didn't even know it was here and won't care that it's gone. The method was incomplete, in that it didn't track all possible ways an issue could be blocked, and generally shouldn't have been there in the first place.
