@@ -1,4 +1,6 @@
-**July 2023: This project is now packaged as the gem [jirametrics](https://rubygems.org/gems/jirametrics) and so the installation instructions are quite different (simpler).**
+```ruby
+gem install jirametrics
+```
 
 # Overview
 
@@ -19,10 +21,10 @@ Alternatively, this tool can directly [generate HTML](https://github.com/mikebow
 
 At a high level, the steps to use this are as follows.
 
-1. Run "gem install jirametrics". Note that you'll need to be on at least [ruby](https://www.ruby-lang.org/en/) 3 or higher. This will work with [JRuby](https://www.jruby.org) 9.4 or higher, if you prefer to run it on a Java Virtual Machine.
+1. Run `gem install jirametrics`. Note that you'll need to be on at least [ruby](https://www.ruby-lang.org/en/) 3 or higher. This will work with [JRuby](https://www.jruby.org) 9.4 or higher, if you prefer to run it on a Java Virtual Machine.
 2. Create a file with [Jira connection details](https://github.com/mikebowler/jira-export/wiki/Jira-Configuration)
 3. Create a file with all the [configuration details](https://github.com/mikebowler/jira-export/wiki/Common-configuration). What projects, etc.
-4. Run "jirametrics download" to pull all the data out of Jira.
-5. Run "jirametrics export" to create CSV files (or HTML reports) from the data that we already got from Jira.
+4. Run `jirametrics download` to pull all the data out of Jira.
+5. Run `jirametrics export` to create CSV files (or HTML reports) from the data that we already got from Jira.
 
-Both of those commands support the option --config to specify the name of the configuration file. If not specified, it looks for file called config.rb. Example: "jirametrics download --config myConfig.rb"
+Both of those commands support the option --config to specify the name of the configuration file. If not specified, it looks for file called config.rb. Example: `jirametrics download --config myConfig.rb`
