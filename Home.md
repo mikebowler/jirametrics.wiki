@@ -1,3 +1,4 @@
+
 ```ruby
 gem install jirametrics
 ```
@@ -17,7 +18,7 @@ Alternatively, this tool can directly [generate HTML](https://github.com/mikebow
 * Running it (see below)
 * [Change log](https://github.com/mikebowler/jira-export/wiki/Changes)
 
-# Overview
+# Installation
 
 At a high level, the steps to use this are as follows.
 
