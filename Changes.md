@@ -1,5 +1,9 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# 1.0.0.pre
+
+* Project is now packaged as a gem 'jirametrics'. This changelog will now list changes by version number instead of by date. 
+
 # June 2023
 
 * Added completed items to the Daily WIP by Blocked and Stalled chart. In the process, fixed a bug that had been causing miscounts in the total.
