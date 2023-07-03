@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # 1.0.0.pre
 
+* Commands are now through the jirametrics tool, rather than rake. So you will execute `jirametrics export` rather than `rake export`
 * Project is now packaged as a gem 'jirametrics'. This changelog will now list changes by version number instead of by date. `gem install jirametrics`
 * Project has been renamed to jirametrics from jira-export because there was already a ruby gem by that name.
 
