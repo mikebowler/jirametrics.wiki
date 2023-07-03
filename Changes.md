@@ -2,7 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # 1.0.0.pre
 
-* Project is now packaged as a gem 'jirametrics'. This changelog will now list changes by version number instead of by date. 
+* Project is now packaged as a gem 'jirametrics'. This changelog will now list changes by version number instead of by date. `gem install jirametrics`
 
 # June 2023
 
