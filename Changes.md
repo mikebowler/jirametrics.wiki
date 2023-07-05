@@ -1,6 +1,6 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
-# 1.0.0.pre
+# v1.0.1
 
 * Commands are now through the jirametrics tool, rather than rake. So you will execute `jirametrics export` rather than `rake export`
 * Project is now packaged as a gem 'jirametrics'. This changelog will now list changes by version number instead of by date. `gem install jirametrics`
