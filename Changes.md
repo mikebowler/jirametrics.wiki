@@ -2,7 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # Next release
 
-* Added --name parameter to export and download so that we can selectively work with a subset of the named projects. Wildcards are supported just as in a terminal
+* Added --name parameter to export and download so that we can selectively work with a subset of the named projects. Wildcards are supported just as in a terminal. Usage: `jirametrics export --name "a*"` to export only the projects starting with 'a'.
 
 # v1.0.1 (July 3, 2023)
 
