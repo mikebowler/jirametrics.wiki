@@ -1,5 +1,9 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# Next release
+
+* Added --name parameter to export and download so that we can selectively work with a subset of the named projects. Wildcards are supported just as in a terminal
+
 # v1.0.1 (July 3, 2023)
 
 * Commands are now through the jirametrics tool, rather than rake. So you will execute `jirametrics export` rather than `rake export`
