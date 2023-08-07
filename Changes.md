@@ -1,5 +1,9 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# Next
+
+* Fixes a bug when Jira chooses not to return a creator element in the issue. Theoretically impossible but it's been seen in production.
+
 # v1.0.2 (Aug 3, 2023)
 
 * Added --name parameter to export and download so that we can selectively work with a subset of the named projects. Wildcards are supported just as in a terminal. Usage: `jirametrics export --name "a*"` to export only the projects starting with 'a'.
