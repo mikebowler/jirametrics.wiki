@@ -2,6 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # Next
 
+* Added the command 'go' that will do a download, followed by an export
 * Fixes a bug when Jira chooses not to return a creator element in the issue. Theoretically impossible but it's been seen in production.
 
 # v1.0.2 (Aug 3, 2023)
