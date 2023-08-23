@@ -1,6 +1,6 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
-# Next
+# v1.1 (Aug 22, 2023)
 
 * Added the command 'go' that will do a download, followed by an export
 * Fixes a bug when Jira chooses not to return a creator element in the issue. Theoretically impossible but it's been seen in production.
