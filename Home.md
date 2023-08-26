@@ -25,6 +25,20 @@ At a high level, the steps to use this are as follows.
 1. Run `gem install jirametrics`. Note that you'll need to be on at least [ruby](https://www.ruby-lang.org/en/) 3 or higher. This will work with [JRuby](https://www.jruby.org) 9.4 or higher, if you prefer to run it on a Java Virtual Machine.
 2. Create a file with [Jira connection details](https://github.com/mikebowler/jira-export/wiki/Jira-Configuration)
 3. Create a file with all the [configuration details](https://github.com/mikebowler/jira-export/wiki/Common-configuration). What projects, etc.
-4. Run `jirametrics go` to pull all the data out of Jira and generate CVS or reports. Note that you can still do the download and export separately with `jirametrics download` and `jirametrics export` if you wish.
+4. Run `jirametrics go` to pull all the data out of Jira and generate CVS or reports. Other commands are below.
 
-Both of those commands support the option --config to specify the name of the configuration file. If not specified, it looks for file called config.rb. Example: `jirametrics download --config myConfig.rb`
+## Commands
+
+| Command | Description |
+|:--------|:-------|
+| go | Same as calling download, followed by export. It's just a shorter way to do it all at once. |
+| download | Download all the data from Jira |
+| export | Generate the respective output files. These could be CSV's or HTML reports, as specified in the configuration |
+
+## Options
+
+| Option | Description |
+|:--------|:-------|
+| config | By default, the tool assumes that you've put your configuration in a file called config.rb. If you want to use different names then you can specify that with the `--config <filename>` option. This is useful if you want to have multiple configuration files and only call one or another. |
+| name | If you have a large configuration file and only want to run a subset of the projects within it, you can use the `--name <name>` option. Example: `jirametrics go --name "a*"` will run all the projects starting with the letter 'a' |
+
