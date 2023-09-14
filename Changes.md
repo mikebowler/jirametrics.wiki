@@ -1,5 +1,9 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# v1.2 (Sep 14, 2023)
+
+* Fixed bug in link creation when Jira isn't hosted at the top level of the domain.
+
 # v1.1 (Aug 22, 2023)
 
 * Added the command 'go' that will do a download, followed by an export
