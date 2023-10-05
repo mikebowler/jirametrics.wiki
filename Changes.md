@@ -1,5 +1,10 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# v1.2.1 (Oct 5, 2023)
+
+* Fixed some misleading text on the AgingWorkBarChart
+* Fixed bug with loading the English gem that appeared to only happen on linux systems
+
 # v1.2 (Sep 14, 2023)
 
 * Fixed bug in link creation when Jira isn't hosted at the top level of the domain.
