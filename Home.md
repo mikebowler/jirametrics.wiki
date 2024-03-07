@@ -11,7 +11,7 @@ You can export CSV files that can be used with various spreadsheets, like the ex
 
 Alternatively, this tool can directly [generate HTML](https://github.com/mikebowler/jira-export/wiki/HTML-Reports) files with pretty charts in them.
 
-* Installation
+* Installation (below)
 * Configuring [how it connects to Jira](https://github.com/mikebowler/jira-export/wiki/Jira-Configuration).
 * Configuring the [common portions of the export](https://github.com/mikebowler/jira-export/wiki/Common-configuration)
 * Specifically configuring it to [export raw data](https://github.com/mikebowler/jira-export/wiki/Exporting-raw-data) or to generate [HTML reports](https://github.com/mikebowler/jira-export/wiki/HTML-Reports). (You'll need to set one of these)
