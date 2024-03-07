@@ -5,7 +5,11 @@ This page is for people who have chosen to run `jirametrics` on a Java VM. If yo
 ```
 export JAVA_OPTS="--add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.base/java.io=ALL-UNNAMED"
 ```
-3. You will now invoke the tool with `jruby -S jirametrics` instead of just `jirametrics` as the rest of the instructions say. Everything else is the same.
-4. You're done. Now back to the [main instructions](https://github.com/mikebowler/jirametrics/wiki).
+3. Install `jirametrics` with...
+```
+jruby -S gem install jirametrics
+```
+4. You will now invoke the tool with `jruby -S jirametrics` instead of just `jirametrics` as the rest of the instructions say. Everything else is the same.
+5. You're done. Now back to the [main instructions](https://github.com/mikebowler/jirametrics/wiki).
 
 Be aware that the tests currently do not all pass on JRuby due to some inconsistencies between MRI and JRuby. It's on the list to fix, but isn't very high in priority. 🤷‍♂️
