@@ -1,9 +1,11 @@
-The exporter itself runs fine on JRuby 9.4 or higher. 
+This page is for people who have chosen to run `jirametrics` on a Java VM. If you want to run it on native ruby then go back to the [main instructions](https://github.com/mikebowler/jirametrics/wiki).
 
-Be aware that the tests currently do not all pass due to some inconsistencies between MRI and JRuby. It's on the list to fix.
-
-You will need to set one environment variable if you're using the dependency report. If you don't set this then the exporter will hang when trying to generate the diagram.
-
+1. Install [JRuby](https://www.jruby.org) 9.4 or higher. In my case that's as simple as `brew install jruby`. If you aren't using `brew` then see the JRuby docs.
+2. Set the JAVA_OPTS environment variable as shown here. If you don't do that then the tool will hang when it tries to generate the dependency report.
 ```
 export JAVA_OPTS="--add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.base/java.io=ALL-UNNAMED"
 ```
+3. You will now invoke the tool with `jruby -S jirametrics` instead of just `jirametrics` as the rest of the instructions say. Everything else is the same.
+4. You're done. Now back to the [main instructions](https://github.com/mikebowler/jirametrics/wiki).
+
+Be aware that the tests currently do not all pass on JRuby due to some inconsistencies between MRI and JRuby. It's on the list to fix, but isn't very high in priority. 🤷‍♂️
