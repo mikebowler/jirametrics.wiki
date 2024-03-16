@@ -1,7 +1,4 @@
-
-```ruby
-gem install jirametrics
-```
+**Quick Start:** If you just want to see something working fast, without wading through a lot of documentation on configuration, jump to the [QuickStart](https://github.com/mikebowler/jirametrics/wiki/Quick-Start) and come back to the rest later.
 
 # Overview
 
