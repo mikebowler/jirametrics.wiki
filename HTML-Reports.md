@@ -46,6 +46,29 @@ file do
 end
 ```
 
+## Specifying when the work starts and stops
+
+The `cycletime` declaration tells us how we determine the cycletime (start and stop times) for that item.
+
+```ruby
+cycletime do
+  start_at first_time_in_status_category('In Progress')
+  stop_at stil_in_status_category('Done')
+end
+```
+
+`first_time_in_status_category` is exactly that. The first time that we enter a status belonging to the specified status category. In a normal installation of Jira, there will only be three status categories: `To Do`, `In Progress`, and `Done`. Theoretically you won't ever see others but we've seen `null` as an option.
+
+`still_in_status_category` means that not only has it entered that category, but it's still there. This is relevant if it was moved to Done, for example, and then moved backwards so it isn't done anymore.
+
+`first_time_in_status` and `still_in_status` are the same except for status names, not status category names.
+
+`first_time_in_or_right_of_column` and `first_time_in_or_right_of_column` take the name of a column and key off of that.
+
+`created` uses the time this issue was created.
+
+`first_resolution` and `last_resolution` take the time from either the first or last time the resolution was set. Typically resolution is set when an item becomes `Done` but this is again configurable.
+
 ## Cycletime Scatterplot
 
 Plots the cycle time (y axis) against the date that the work completed (x axis).
