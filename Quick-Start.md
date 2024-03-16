@@ -108,4 +108,4 @@ end
 
 ---
 
-Note:  `standard_project` is the fastest way to get something up and running but it makes a lot of assumptions about how your boards work. You'll likely want to create your own variation of that, that works better for you. Refer to [the source for that](https://github.com/mikebowler/jirametrics/blob/main/lib/jirametrics/examples/standard_project.rb) to see how you could customize your own. The jirametrics tool is a lot more customizable than is shown in `standard_project`.
+Note:  `standard_project` is the fastest way to get something up and running but it makes a lot of assumptions about how your boards work. You'll likely want to create your own variation of that, that works better for you. Refer to [the docs for that](https://github.com/mikebowler/jirametrics/wiki/Examples-folder) to see how you could customize your own. The jirametrics tool is a lot more customizable than is shown in `standard_project`.
