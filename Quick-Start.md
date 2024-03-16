@@ -1,4 +1,4 @@
-There are so many possible configuration changes, that it can be a little overwhelming. This page will show one quick end to end from not having anything installed to a full report.
+There are so many possible configuration changes, that it can be a little overwhelming. This page will show one quick end-to-end from not having anything installed to a full report.
 
 Assuming you already have [ruby](ruby-lang.org) 3.0+ installed, run:
 
@@ -101,3 +101,7 @@ Exporter.configure do
   standard_project name: 'Board2', file_prefix: 'board2', boards: { 3 => :default }
 end
 ```
+
+---
+
+Note:  `standard_project` is the fastest way to get something up and running but it makes a lot of assumptions about how your boards work. You'll likely want to create your own variation of that, that works better for you. Refer to [the source for that](https://github.com/mikebowler/jirametrics/blob/main/lib/jirametrics/examples/standard_project.rb) to see how you could customize your own. The jirametrics tool is a lot more customizable than is shown in `standard_project`.
