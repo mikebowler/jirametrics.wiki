@@ -1,4 +1,4 @@
-There are so many possible configuration changes, that it can be a little overwhelming. This page will show one quick end-to-end from not having anything installed to a full report, in just a few minutes.
+There are so many possible configuration options for this tool, that it can be a little overwhelming to get your first report working. This page will show one quick end-to-end from not having anything installed to a full report, in just a few minutes.
 
 Assuming you already have [ruby](ruby-lang.org) 3.0+ installed, run:
 
