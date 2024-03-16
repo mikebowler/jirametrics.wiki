@@ -17,7 +17,7 @@ cd myreports
 
 The two configuration files you're going to create will all be in this directory, and you'll be running the tool from here as well.
 
-Create a file called jira_config.json and populate it [as described here](https://github.com/mikebowler/jirametrics/wiki/Jira-Configuration).
+Create a file called `jira_config.json` and populate it [as described here](https://github.com/mikebowler/jirametrics/wiki/Jira-Configuration).
 
 In my case, I'm on an instance of Jira Cloud and so mine looks like this. You'll need to change it to reflect your own settings.
 
@@ -29,7 +29,7 @@ In my case, I'm on an instance of Jira Cloud and so mine looks like this. You'll
 }
 ```
 
-Create another file called config.rb and fill it with this.
+Create another file called `config.rb` and fill it with this.
 
 ```
 require 'jirametrics/examples/standard_project'
@@ -60,7 +60,7 @@ Once you've found that board id, put it in the `config.rb` now.
 
 On the `sample_project line`, you'll likely also want to change the `name` and `file_prefix` to something that is more descriptive for the board you're about to pull. Or you can leave it alone for now, until you've seen it run once.
 
-**Optional: Graphviz** If you want to use the dependency chart, which is included in `standard_project` by default then you'll want to install [graphviz](https://graphviz.org/download/). In my case, that was as simple was `brew install graphviz`. Note that nothing will blow up if you don't install this - you just won't get the dependency chart in the output.
+**Optional:** If you want to use the dependency chart, which is included in `standard_project` by default then you'll want to install [graphviz](https://graphviz.org/download/). In my case, that was as simple was `brew install graphviz`. Note that nothing will blow up if you don't install this - you just won't get the dependency chart in the output.
 
 Now we're ready to run the tool. From the command line, run:
 
@@ -86,7 +86,7 @@ Sample
 
 Now if you look at the `target` directory (that name was specified in the config above and can be changed), you'll see a bunch of files that are all data downloaded from Jira, plus one with an `.html` extension. Open that html in a web browser and be amazed ;-)
 
-For a single board, that's it. It will have pulled the most recent 90 days worth of data and you can get the latest at any time by rerunning `jirametrics go`.
+For a single board, that's it. It will have pulled the most recent 90 days worth of data and you can get the latest at any time by re-running `jirametrics go`.
 
 ---
 
