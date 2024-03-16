@@ -63,7 +63,7 @@ end
 
 `first_time_in_status` and `still_in_status` are the same except for status names, not status category names.
 
-`first_time_in_or_right_of_column` and `first_time_in_or_right_of_column` take the name of a column and key off of that.
+`first_time_in_or_right_of_column` and `still_in_or_right_of_column` take the name of a column and key off of that.
 
 `created` uses the time this issue was created.
 
