@@ -1,0 +1,55 @@
+There are a couple of example files in the [examples](https://github.com/mikebowler/jirametrics/tree/main/lib/jirametrics/examples) folder. While it's possible that these might work well for you out-of-the-box, there's a good chance that they won't, because there is too much variation between Jira instances.
+
+For example...
+* There are no link types guaranteed to be in any instance. Not even "Cloned By" is guaranteed to be there.
+* Custom fields can be different across instances, meaning that common field names such as `Sprint` might have a different meaning in a different instance. I've seen this.
+* Priority names are different in every project
+* Issue types can be different for every project
+
+This is why everything is so configurable in this tool. You will need to make it work with whatever configuration you have.
+
+So use these examples for ideas but don't assume that they're already perfect for you. They may not be.
+
+You would use any of them by requiring them from the examples folder and then adding them to your config like this.
+
+```ruby
+# Required here
+require 'jirametrics/examples/standard_project'
+
+Exporter.configure do
+  timezone_offset '-08:00'
+
+  target_path 'target/'
+  jira_config 'jira_config.json'
+
+  # Used here
+  standard_project name: 'Sample', file_prefix: 'sample', boards: { 2 => :default }
+end
+```
+
+# Standard project
+
+The `standard_project` method is a very quick way to configure a single teams board(s).
+
+```ruby
+standard_project name: 'Sample', file_prefix: 'sample', boards: { 2 => :default }
+```
+
+| Parameter | Description |
+|:--------|:-------|
+| `name` | The name that you're giving to this project. It will be used in the report but does not have to match any fields inside Jira itself. |
+| `file_prefix` | This is the file prefix that will be used for all downloaded files. This is for your use only and does not have to match to any fields inside Jira |
+| `boards` | This is a hash of key/value pairs where the keys are the board ids and the values tell `jirametrics` how to determine the start and end points of every item passing through. Examples of this below. |
+| `ignore_issues` | It's common that we want to exclude some specific issues from the report because they're outliers and they skew the data in undesirable ways. This is a list of ids to exclude. Example: `ignore_issues: ['ABC123' ,'ABC456']` |
+| `starting_status` | While it's highly undesirable to move items back to the backlog, some teams have to do that and so the tool accommodates it. This status is the one that is considered the starting point. If we move back to this, we consider it in the backlog and not started. If we don't specify this parameter and this is a kanban board, then we use whatever statuses have been configured as `backlog` for that. Sprint boards don't have this concept. |
+
+The value passed into `boards` is a little more complicated. It might be `:default` which assumes that we start the item when it enters the `In Progress` status category and stop it when it crosses into the `Done` status category. You might think that all boards would be configured that way and yet we find that only about half the boards we work with, do that.
+
+If it's not `:default` then it will be the same hash that you would normally pass into a `cycletime` declaration. See the section on [HTML reports](https://github.com/mikebowler/jirametrics/wiki/HTML-Reports) for options for that.
+
+```ruby
+standard_project name: 'Sample', file_prefix: 'sample', boards: { 2 => {
+  start_at first_time_in_status_category('In Progress')
+  stop_at currently_in_status_category('Done')
+} }
+```
