@@ -53,3 +53,13 @@ standard_project name: 'Sample', file_prefix: 'sample', boards: { 2 => {
   stop_at currently_in_status_category('Done')
 } }
 ```
+
+# Aggregated projects
+
+The `aggregated_project` will give you the beginnings of a report across boards. This still needs a lot of work, but you may get some ideas from it.
+
+```ruby
+aggregated_project name: 'Cross team', project_names: ['Sample', 'Test']
+```
+
+It takes its own name and then a list of names for other projects that were likely all defined by `standard_project` above. It will take all the data from all of those boards and merge them together.
