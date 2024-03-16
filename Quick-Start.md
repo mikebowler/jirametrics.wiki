@@ -21,7 +21,7 @@ Create a file called `jira_config.json` and populate it [as described here](http
 
 In my case, I'm on an instance of Jira Cloud and so mine looks like this. You'll need to change it to reflect your own settings.
 
-```
+```json
 {
   "url": "https://improvingflow.atlassian.net",
   "email": "mbowler@gargoylesoftware.com",
@@ -31,7 +31,7 @@ In my case, I'm on an instance of Jira Cloud and so mine looks like this. You'll
 
 Create another file called `config.rb` and fill it with this.
 
-```
+```ruby
 require 'jirametrics/examples/standard_project'
 
 Exporter.configure do
@@ -92,7 +92,7 @@ For a single board, that's it. It will have pulled the most recent 90 days worth
 
 When you want to add a second board, that goes in the same `config.rb file` so now it might look like this:
 
-```
+```ruby
 require 'jirametrics/examples/standard_project'
 
 Exporter.configure do
