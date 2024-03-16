@@ -86,6 +86,10 @@ Sample
 
 Now if you look at the `target` directory (that name was specified in the config above and can be changed), you'll see a bunch of files that are all data downloaded from Jira, plus one with an `.html` extension. Open that html in a web browser and be amazed ;-)
 
+For a single board, that's it. It will have pulled the most recent 90 days worth of data and you can get the latest at any time by rerunning `jirametrics go`.
+
+---
+
 When you want to add a second board, that goes in the same `config.rb file` so now it might look like this:
 
 ```
