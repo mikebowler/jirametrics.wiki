@@ -18,7 +18,7 @@ Navigate to https://id.atlassian.com/manage-profile/security/api-tokens and crea
 }
 ```
 
-Note that we've only seen API Tokens work with Jira cloud. If you're using Jira Server, move on to the next option.
+Note that we've only seen API Tokens work with Jira cloud. If you're using Jira Server or Jira Data Centre, move on to the next option.
 
 Theoretically you could replace the token with your password for a Jira Server installation but we don't have an environment to test that in.  Even if it does work, it would be sending your password in the clear, which is a significant security exposure.
 
