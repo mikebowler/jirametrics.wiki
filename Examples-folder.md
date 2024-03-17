@@ -45,7 +45,7 @@ standard_project name: 'Sample', file_prefix: 'sample', boards: { 2 => :default 
 
 The value passed into `boards` is a little more complicated. It might be `:default` which assumes that we start the item when it enters the `In Progress` status category and stop it when it crosses into the `Done` status category. You might think that all boards would be configured that way and yet we find that only about half the boards we work with, do that.
 
-If it's not `:default` then it will be the same hash that you would normally pass into a `cycletime` declaration. See the section on [HTML reports](https://github.com/mikebowler/jirametrics/wiki/HTML-Reports) for options for that.
+If it's not `:default` then it will be the same hash that you would normally pass into a `cycletime` declaration. See the section on [[HTML reports|HTML-Reports]] for options for that.
 
 ```ruby
 standard_project name: 'Sample', file_prefix: 'sample', boards: { 2 => {
