@@ -17,7 +17,7 @@ cd myreports
 
 The two configuration files you're going to create will all be in this directory, and you'll be running the tool from here as well.
 
-Create a file called `jira_config.json` and populate it [as described here](https://github.com/mikebowler/jirametrics/wiki/Jira-Configuration).
+Create a file called `jira_config.json` and populate it [[as described here|Jira-Configuration]].
 
 In my case, I'm on an instance of Jira Cloud and so mine looks like this. You'll need to change it to reflect your own settings.
 
@@ -108,4 +108,4 @@ end
 
 ---
 
-Note:  `standard_project` is the fastest way to get something up and running but it makes a lot of assumptions about how your boards work. You'll likely want to create your own variation of that, that works better for you. Refer to [the docs for that](https://github.com/mikebowler/jirametrics/wiki/Examples-folder) to see how you could customize your own. The jirametrics tool is a lot more customizable than is shown in `standard_project`.
+Note:  `standard_project` is the fastest way to get something up and running but it makes a lot of assumptions about how your boards work. You'll likely want to create your own variation of that, that works better for you. Refer to [[the docs for that|Examples-folder]] to see how you could customize your own. The jirametrics tool is a lot more customizable than is shown in `standard_project`.
