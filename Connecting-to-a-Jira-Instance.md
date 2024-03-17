@@ -1,3 +1,5 @@
+This configuration step is all about how `jirametrics` connects to your Jira instance, and this can sometimes be the hardest step. Using one of the three methods below, we've been able to connect to every Jira instance we've tried. If you encounter one that you just can't connect to, let us know.
+
 Create a file such as "jira.config". The actual name doesn't matter at this point because the main configuration file will contain a reference to it. What goes into this file depends on the type of authentication that you use with your Jira instance.
 
 The code currently supports three authentication mechanisms with Jira. There are two different access tokens supported by Jira and your instance likely supports at least one of the two. If neither works then fall back to the cookie method.
