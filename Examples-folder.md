@@ -6,7 +6,7 @@ For example...
 * Priority names are different in every project
 * Issue types can be different for every project
 
-This is why everything is so configurable in this tool. You will need to make it work with whatever configuration you have.
+This is why everything is so configurable in this tool. You will need to make it work with whatever configuration you have, even when the way your Jira has been configured makes no real sense.
 
 So use these examples for ideas but don't assume that they're already perfect for you. They may not be.
 
