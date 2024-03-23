@@ -129,6 +129,15 @@ end
 | 'intercept_jql' | Pass a lambda that can make changes to the JQL before it's executed. If you have to use this then your Jira instance is pretty poorly configured. It's here because we have to work with instances that are. |
 | 'customfield_parent_links' | A list of custom_field ids that link to parent keys. If you're using Jira Advanced Roadmap then parent relationships will be set up with a custom field and this is how you set it up. |
 
+Lastly, we can anonymize the report with the **anonymize** setting.
+
+```ruby
+project do
+  anonymize
+  ...
+end
+```
+
 ## Download configuration ##
 
 The board ids that you specify will be used to determine what issues to download.
