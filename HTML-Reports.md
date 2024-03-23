@@ -247,10 +247,12 @@ What if you don't use the story point field and use something custom like TShirt
 ```ruby
 story_point_accuracy_chart do
   y_axis(sort_order: %w[Small Medium Large], label: "TShirt Sizes") do |issue, started_time|
-    issue.raw['fields']['custom_field_34']
+    issue.raw['fields']['custom_field_34'] 
   end 
 end
 ```
+
+**Note:** In this example, _custom_field_34_ is meant to show what's possible. It may not be that field name in your instance.
 
 | Parameters | Description |
 |:--------|:-------|
