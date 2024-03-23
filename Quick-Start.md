@@ -108,4 +108,6 @@ end
 
 ---
 
-Note:  `standard_project` is the fastest way to get something up and running but it makes a lot of assumptions about how your boards work. You'll likely want to create your own variation of that, that works better for you. Refer to [[the docs for that|Examples-folder]] to see how you could customize your own. The jirametrics tool is a lot more customizable than is shown in `standard_project`.
+Note:  `standard_project` is the fastest way to get something up and running but it makes a lot of assumptions about how your boards work. You'll likely want to create your own variation of that, that works better for you. Refer to [[the docs for standard_project|Examples-folder]] to see how you could customize your own. The jirametrics tool is a lot more customizable than is shown in `standard_project`.
+
+If you want a quick Look at the kinds of charts you can create, look at the [[HTML Reports]] page
