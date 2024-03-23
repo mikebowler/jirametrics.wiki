@@ -236,6 +236,9 @@ sprint_burndown :counts_only
 
 Graphs story point estimates (y axis) against the actual cycle time of the item. It's useful to be able to see how much correlation there is between the estimates and the actual time it took.
 
+
+![Estimate accuracy](https://github.com/mikebowler/jirametrics/assets/1743195/f1550ea3-4746-4727-a593-8c6d85bc4422)
+
 _Spoiler: There is never any correlation between the two, which begs the question "why we even do story point estimates if they're never accurate?"_
 
 ```ruby
