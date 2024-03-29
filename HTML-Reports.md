@@ -81,7 +81,7 @@ Rules options
 | Rule | Description |
 |:--------|:-------|
 | label|The name used for the group |
-| color |The color used for the group |
+| color |The color used for the group. If a colour isn't set then it will be randomly chosen. |
 | ignore |Discard this item from the dataset |
 
 <img width="1224" alt="scatterplot" src="https://user-images.githubusercontent.com/1743195/172074171-a94fd773-23ad-4aa3-af5b-2bc6bdc0abb4.png">
@@ -124,7 +124,7 @@ Rules options
 | Rule | Description |
 |:--------|:-------|
 | label|The name used for the group |
-| color |The color used for the group |
+| color |The color used for the group. If no color is specified then it will be randomly chosen. |
 | ignore |Discard this item from the dataset |
 
 <img width="1224" alt="histogram" src="https://user-images.githubusercontent.com/1743195/172074191-d07480f7-49d3-413e-a9e5-bf9cc95449e5.png">
@@ -144,7 +144,7 @@ Rules options
 | Rule | Description |
 |:--------|:-------|
 | label|The name used for the group |
-| color |The color used for the group |
+| color |The color used for the group. If no color is specified then it will be randomly chosen. |
 | ignore |Discard this item from the dataset |
 
 Example
@@ -185,7 +185,7 @@ Rules options
 | Rule | Description |
 |:--------|:-------|
 | label|The name used for the group |
-| color |The color used for the group |
+| color |The color used for the group. If no color is specified then it will be randomly chosen. |
 | ignore |Discard this item from the dataset |
 
 ## Daily WIP by Age
