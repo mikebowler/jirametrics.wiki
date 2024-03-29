@@ -208,6 +208,25 @@ daily_wip_by_blocked_stalled_chart
 
 <img width="1433" alt="Screen Shot 2022-09-18 at 10 26 27 AM" src="https://user-images.githubusercontent.com/1743195/190920668-8c8ee505-32b6-4331-a7a0-466f4aa5c16c.png">
 
+## Custom Daily WIP charts
+
+The two charts above are just customized versions of the more generic `daily_wip_chart`. If you want to build your own, you can do that with code like the example below. This example groups the daily WIP by the parent of the ticket in progress.
+
+```ruby
+daily_wip_chart do
+  header_text 'Daily WIP by Parent'
+  description_text <<-TEXT
+    How much work is in progress, grouped by the parent of the issue. This will give us an
+    indication of how focused we are on higher level objectives. If there are many parent
+    tickets in progress at the same time, either this team has their focus scattered or we
+    aren't doing a good job of splitting those parent tickets. Neither of those is desirable.
+  TEXT
+  grouping_rules do |issue, rules|
+    rules.label = issue.parent&.key || 'No parent'
+    rules.color = 'white' if rules.label == 'No parent' 
+  end
+end
+```
 
 ## Expedited chart
 
