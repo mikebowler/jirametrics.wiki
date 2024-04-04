@@ -92,9 +92,15 @@ end
 
 ## Project configuration ##
 
+### File prefix declaration
+
 The **file_prefix** will be used in the filenames of all files created during download or during the export.
 
+### Download section
+
 The **download** section contains all the information specific to the project in Jira. There can only be one of these.
+
+### File section
 
 The **file** section contains information specific to the output file we're going to create. There can be multiples of these, if we're generating multiple different files.
 
@@ -112,6 +118,20 @@ project do
 end
 ```
 
+### Status category mapping
+
+**status_category_mapping** is there to work around a specific problem where statuses have been deleted from Jira but the Issue histories still reference that status. In this case, you'll get an error during the export, telling you to add a `status_category_mapping` and you put it inside the project section.
+
+The category will always be one of 'To Do', 'In Progress', or 'Done'. The status will be the name of the status that we can't find and that will be named in the error message above.
+
+```ruby
+project do
+  status_category_mapping status: 'MyNewStatus', category: 'In Progress'
+end
+```
+
+### Settings
+
 The project section also has the ability to add custom settings that are used in various places. Each of these custom settings is unique and they're described in the table below.
 
 ```ruby
@@ -128,6 +148,8 @@ end
 | 'ignore_ssl_errors' | true to ignore the SSL errors that are common with self-signed certificates |
 | 'intercept_jql' | Pass a lambda that can make changes to the JQL before it's executed. If you have to use this then your Jira instance is pretty poorly configured. It's here because we have to work with instances that are. |
 | 'customfield_parent_links' | A list of custom_field ids that link to parent keys. If you're using Jira Advanced Roadmap then parent relationships will be set up with a custom field and this is how you set it up. |
+
+### Anonymization
 
 Lastly, we can anonymize the report with the **anonymize** setting.
 
