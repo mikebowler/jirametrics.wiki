@@ -37,5 +37,5 @@ At a high level, the steps to use this are as follows.
 | Option | Description |
 |:--------|:-------|
 | config | By default, the tool assumes that you've put your configuration in a file called config.rb. If you want to use different names then you can specify that with the `--config <filename>` option. This is useful if you want to have multiple configuration files and only call one or another. |
-| name | If you have a large configuration file and only want to run a subset of the projects within it, you can use the `--name <name>` option. Example: `jirametrics go --name "a*"` will run all the projects starting with the letter 'a' |
+| name | If you have a large configuration file and only want to run a subset of the projects within it, you can use the `--name <name>` option. Example: `jirametrics go --name "a*"` will run all the projects starting with the letter 'a'. The name it compares against is the one specified on the project section. |
 
