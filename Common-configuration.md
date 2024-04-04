@@ -100,6 +100,17 @@ The **file_prefix** will be used in the filenames of all files created during do
 
 The **download** section contains all the information specific to the project in Jira. There can only be one of these.
 
+The board ids that you specify will be used to determine what issues to download.
+
+The **rolling_date_count** indicates how many days back we're looking for files. For example, if we say "rolling_date_count 90" then we're retrieving any items that have closed in the last 90 days. We always return items that are still open, regardless of date. If this field isn't specified then we retrieve all issues that have ever been in this project and that's usually undesirable.
+
+```ruby
+download do
+  rolling_date_count 90
+  board_ids 1
+end
+```
+
 ### File section
 
 The **file** section contains information specific to the output file we're going to create. There can be multiples of these, if we're generating multiple different files.
@@ -118,7 +129,31 @@ project do
 end
 ```
 
-### Status category mapping
+The **file** section contains information about a specific file that we want to export.
+
+**file_suffix** specifies the suffix that will be used for the generated file. If not specified, it defaults to '.csv'
+
+The **columns** block provides information about the actual data that will be exported.
+
+**only_use_row_if** is a bit of a hack to exclude rows that we don't want to see in the export. For example, sometimes we only want to write a row if it has either a start date or an end date or both. We could use this to exclude the row unless one of those values is present.
+
+The full list of issues is made available in the **issues** variable so it's possible to do things like exclude issues we don't want. The sample below is excluding any issues that are either epics or sub-tasks. We'll often use it to exclude specific issues that we know have bad data.
+
+```ruby
+file do
+  file_suffix '.csv'
+
+  issues.reject! do |issue|
+    %w[Sub-task Epic].include? issue.type
+  end
+
+  only_use_row_if do |row|
+    row[0] || row[1]
+  end
+end
+```
+
+### Status category mapping declaration
 
 **status_category_mapping** is there to work around a specific problem where statuses have been deleted from Jira but the Issue histories still reference that status. In this case, you'll get an error during the export, telling you to add a `status_category_mapping` and you put it inside the project section.
 
@@ -157,44 +192,5 @@ Lastly, we can anonymize the report with the **anonymize** setting.
 project do
   anonymize
   ...
-end
-```
-
-## Download configuration ##
-
-The board ids that you specify will be used to determine what issues to download.
-
-The **rolling_date_count** indicates how many days back we're looking for files. For example, if we say "rolling_date_count 90" then we're retrieving any items that have closed in the last 90 days. We always return items that are still open, regardless of date. If this field isn't specified then we retrieve all issues that have ever been in this project and that's usually undesirable.
-
-```ruby
-download do
-  rolling_date_count 90
-  board_ids 1
-end
-```
-
-## File configuration ##
-
-This section contains information about a specific file that we want to export.
-
-**file_suffix** specifies the suffix that will be used for the generated file. If not specified, it defaults to '.csv'
-
-The **columns** block provides information about the actual data that will be exported.
-
-**only_use_row_if** is a bit of a hack to exclude rows that we don't want to see in the export. For example, sometimes we only want to write a row if it has either a start date or an end date or both. We could use this to exclude the row unless one of those values is present.
-
-The full list of issues is made available in the **issues** variable so it's possible to do things like exclude issues we don't want. The sample below is excluding any issues that are either epics or sub-tasks. We'll often use it to exclude specific issues that we know have bad data.
-
-```ruby
-file do
-  file_suffix '.csv'
-
-  issues.reject! do |issue|
-    %w[Sub-task Epic].include? issue.type
-  end
-
-  only_use_row_if do |row|
-    row[0] || row[1]
-  end
 end
 ```
