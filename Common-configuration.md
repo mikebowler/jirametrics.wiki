@@ -92,6 +92,16 @@ end
 
 ## Project configuration ##
 
+### Naming the project
+
+A name can be passed into the project and if you have multiple projects defined, we recommend that you do.
+
+```ruby
+project name: "MyName" do
+  ...
+end
+```
+
 ### File prefix declaration
 
 The **file_prefix** will be used in the filenames of all files created during download or during the export.
