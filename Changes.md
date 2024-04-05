@@ -1,5 +1,10 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# 1.3pre
+
+* Added partial support for NextGen (team managed) projects in order to fix bug #22 where a NextGen project anywhere in the instance could cause jirametrics to blow up, in rare cases. NextGen projects as a whole are not currently supported as it turns out they don't have board ids. More research required.
+* Tweaked the `standard_project` a bit
+
 # v1.2.1 (Oct 5, 2023)
 
 * Fixed some misleading text on the AgingWorkBarChart
