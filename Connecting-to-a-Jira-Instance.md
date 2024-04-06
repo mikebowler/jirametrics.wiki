@@ -4,7 +4,7 @@ Create a file such as "jira.config". The actual name doesn't matter at this poin
 
 The code currently supports three authentication mechanisms with Jira. There are two different access tokens supported by Jira and your instance likely supports at least one of the two. If neither works then fall back to the cookie method.
 
-At the time of this writing (March 2024), Jira Cloud supports the API-Token and Jira Server and Jira Data Centre support the Personal Access Token. No configuration supports both. All of them will work with cookies but it's still the least desirable option. If you're not sure which version of Jira you're using then just try the instructions one by one and see which one works. The other kind of token just won't be an option for you to pick.
+At the time of this writing (April 2024), Jira Cloud supports the API-Token and Jira Server and Jira Data Centre support the Personal Access Token. No configuration supports both. Cookie based authentication has been deprecated in Jira Cloud and at some point will just stop working, but that was the least desirable option anyway. If you're not sure which version of Jira you're using then just try the instructions one by one and see which one works. The other kind of token just won't be an option for you to pick.
 
 # 1. Authentication with the API Token
 
@@ -33,7 +33,7 @@ Navigate to your profile in Jira and on the left menu there will be an option to
 
 # 3. Authentication with cookies
 
-This next option is fairly ugly and should be your last resort.
+This next option is fairly ugly and should be your last resort. It's also been deprecated in Cloud and will stop working at some point.
 
 Once you've logged in with your web browser, your browser will now have authentication cookies saved. If you go into the settings for your brower and copy them, this code can use those cookies for authentication. Generally Jira will set three different cookies and you need them all.
 
