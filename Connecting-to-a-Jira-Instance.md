@@ -37,7 +37,7 @@ This next option is fairly ugly and should be your last resort. It's also been d
 
 Once you've logged in with your web browser, your browser will now have authentication cookies saved. If you go into the settings for your brower and copy them, this code can use those cookies for authentication. Generally Jira will set three different cookies and you need them all.
 
-You'll need to refresh the cookies periodically (daily?) so it's annoying but does work.
+You'll need to refresh the cookies periodically (daily?) so it's annoying.
 
 ```json
 {
