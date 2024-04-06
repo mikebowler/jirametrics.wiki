@@ -2,7 +2,10 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # v1.3 (Apr 5, 2024)
 
-* Added partial support for NextGen (team managed) projects in order to fix bug #22 where a NextGen project anywhere in the instance could cause jirametrics to blow up, in rare cases. NextGen projects as a whole are not currently supported as it turns out they don't have board ids. More research required.
+* Added partial support for NextGen (team managed) projects in order to fix bug #22 where a NextGen project anywhere in the instance could cause jirametrics to blow up, in rare cases. The bug looks like this even though you hadn't set a `status_category_mapping`:
+```
+/jirametrics/project_config.rb:205:in `add_possible_status': Redefining status category Status(name="FakeBacklog", id=10012, category_name="To Do", category_id=2) with Status(name="FakeBacklog", id=10017, category_name="In Progress", category_id=4). Was one set in the config? (RuntimeError)
+```
 * Tweaked the `standard_project` a bit
 
 # v1.2.1 (Oct 5, 2023)
