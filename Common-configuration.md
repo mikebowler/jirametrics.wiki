@@ -121,6 +121,10 @@ download do
 end
 ```
 
+**Notes about board ids:**
+* To find the board id, navigate to the respective board in your web browser and then look at the URL. You'll see a parameter `rapidView` and that's your board id.
+* If you're using a team-managed project (formerly called NextGen), you won't have a board id as team-managed projects don't support that concept. The bad news is that today, we don't support those projects because the API support for them is sorely lacking, even 5 years after team-managed projects were introduced. We do plan to support them at some point so if this is important to you, then reach out and let us know that it's something you need. There have been no requests to support this yet and that's why it's still low priority.
+
 ### File section
 
 The **file** section contains information specific to the output file we're going to create. There can be multiples of these, if we're generating multiple different files.
