@@ -1,5 +1,9 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# v1.5 (April 16, 2024)
+
+* Turns out that the board information returned by Jira Data Centre does not contain the project id and this was causing an exception. Fixed.
+
 # v1.3 (Apr 5, 2024)
 
 * Added partial support for NextGen (team managed) projects in order to fix bug #22 where a NextGen project anywhere in the instance could cause jirametrics to blow up, in rare cases. The bug looks like this even though you hadn't set a `status_category_mapping`:
