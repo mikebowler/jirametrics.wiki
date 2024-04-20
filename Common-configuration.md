@@ -102,6 +102,18 @@ project name: "MyName" do
 end
 ```
 
+### Setting the project id
+
+There are certain situations having to do with team-managed projects where we need to know the id of the project. If this happens and we are unable to determine the project from the board itself (often we can) then you'll get an error about having to specify the project id and you do that like this.
+
+```ruby
+project id: 5 do
+  ...
+end
+```
+
+Note that it's rare that you'll need to do this so I'd ignore it until you get an error.
+
 ### File prefix declaration
 
 The **file_prefix** will be used in the filenames of all files created during download or during the export.
