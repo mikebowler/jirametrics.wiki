@@ -1,5 +1,15 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# Next
+
+* Generally tightened up all the logic around loading statuses, to account for the edge cases introduced by team-managed projects. There will be cases where you'll need to explicitly add a project id to the config and you'll do that as shown. The id won't be needed in most cases so I'd leave it off until the tool complains about needing it.
+```ruby
+project id: 5 do
+  ...
+end
+```
+* Aggregated project sample: Added a WIP chart by parent.
+
 # v1.5 (April 16, 2024)
 
 * Turns out that the board information returned by Jira Data Centre does not contain the project id and this was causing an exception. Fixed.
