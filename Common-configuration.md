@@ -112,7 +112,15 @@ project id: 5 do
 end
 ```
 
-Note that it's rare that you'll need to do this so I'd ignore it until you get an error.
+If you have both a name and an id then you can just chain them together.
+
+```ruby
+project name: 'MyProject', id: 5 do
+  ...
+end
+```
+
+Note that it's rare that you'll need to specify an id so I'd ignore it until you get an error.
 
 ### File prefix declaration
 
