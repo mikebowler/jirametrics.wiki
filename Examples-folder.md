@@ -1,6 +1,6 @@
-There are a couple of example files in the [examples](https://github.com/mikebowler/jirametrics/tree/main/lib/jirametrics/examples) folder. While it's possible that these might work well for you out-of-the-box, there's a good chance that they won't, because there is too much variation between Jira instances.
+There are a couple of example files in the [examples](https://github.com/mikebowler/jirametrics/tree/main/lib/jirametrics/examples) folder. These are intended to give you ideas of how you might use the tool, not as a finished product.
 
-For example...
+It's unlikely that these will work exactly for you simply because there is too much variable in Jira instances. For example...
 * There are no link types guaranteed to be in any instance. Not even "Cloned By" is guaranteed to be there.
 * Custom fields can be different across instances, meaning that common field names such as `Sprint` might have a different meaning in a different instance. I've seen this.
 * Priority names are different in every project
@@ -13,7 +13,6 @@ So use these examples for ideas but don't assume that they're already perfect fo
 You would use any of them by requiring them from the examples folder and then adding them to your config like this.
 
 ```ruby
-# Required here
 require 'jirametrics/examples/standard_project'
 
 Exporter.configure do
@@ -26,6 +25,8 @@ Exporter.configure do
   standard_project name: 'Sample', file_prefix: 'sample', boards: { 2 => :default }
 end
 ```
+
+What's more likely is that you'll create your own project files from the ideas here and include them.
 
 # Standard project
 
