@@ -17,13 +17,16 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 * [Removed] In the `Issue` class, the method `status_id` was deprecated in favour of `status.id`. Removed.
 * [Removed] `status_category_mapping` used to take a type parameter but that was deprecated because we don't need it anymore. Removed now.
 * [Removed] The story point estimation chart used to support a `grouping` but that was deprecated when we changed the type of the chart. Removed.
+* [Removed] If you still had some really old data with the old format for statuses, it was continuing to load because we had redundant code just for that. Removed that extra code.
 * Generally tightened up all the logic around loading statuses, to account for the edge cases introduced by team-managed projects. There will be cases where you'll need to explicitly add a project id to the config and you'll do that as shown. The id won't be needed in most cases so I'd leave it off until the tool complains about needing it.
 ```ruby
 project id: 5 do
   ...
 end
 ```
-* Aggregated project sample: Added a WIP chart by parent.
+* [Aggregated project sample](https://github.com/mikebowler/jirametrics/blob/main/lib/jirametrics/examples/aggregated_project.rb):
+  * Added a WIP chart by parent.
+  * Added a dependency chart that only shows dependencies that cross boards
 
 # v1.5 (April 16, 2024)
 
