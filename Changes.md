@@ -3,7 +3,9 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 # v2.0 (not released yet)
 
 > [!WARNING]
-> Things that had previously been deprecated but had continued to work have been removed. If you've been paying attention to deprecation warnings up to now then there should be no surprises in here. However, if you've been ignoring warnings then this version is a potentially breaking change. See also the page on [deprecated warnings](https://github.com/mikebowler/jirametrics/wiki/Deprecated)
+> Things that had previously been deprecated but had continued to work, have now been removed.
+>
+> If you've been paying attention to deprecation warnings up to now then there should be no surprises in here. However, if you've been ignoring warnings then this version is a potentially breaking change. See also the page on [deprecated warnings](https://github.com/mikebowler/jirametrics/wiki/Deprecated)
 
 * [Removed] Quite a while ago, we changed the directory where issues would be loaded from but the logic still remained to look in the old location as well as the new. Everyone should be on the new by now so removed that unneeded code.
 * [Removed] The old way of configuring grouping rules was deprecated over two years ago but still worked. No longer supported.
