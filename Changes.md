@@ -1,7 +1,22 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
-# Next
+# v2.0 (not released yet)
 
+> [!WARNING]
+> Things that had previously been deprecated but had continued to work have been removed. If you've been paying attention to deprecation warnings up to now then there should be no surprises in here. However, if you've been ignoring warnings then this version is a potentially breaking change. See also the page on [deprecated warnings](https://github.com/mikebowler/jirametrics/wiki/Deprecated)
+
+* [Removed] Quite a while ago, we changed the directory where issues would be loaded from but the logic still remained to look in the old location as well as the new. Everyone should be on the new by now so removed that unneeded code.
+* [Removed] The old way of configuring grouping rules was deprecated over two years ago but still worked. No longer supported.
+* [Removed] Board ids being specified on the download block had been deprecated and are no longer supported.
+* [Removed] Project keys, JQL and filter ids being specified right on the download block had been deprecated and are now removed.
+* [Removed] AgingWorkTable: passing the `priority_name` right into the chart had been deprecated and is now removed
+* [Removed] Chart `total_wip_over_time_chart` had been deprecated and replaced with `daily_wip_by_age_chart`. Now it's removed.
+* [Removed] Chart `blocked_stalled_chart` had been deprecated and replaced with `daily_wip_by_blocked_stalled_chart`. Now it's removed
+* [Removed] Passing the `priority_name` directly into the expedited chart has been deprecated for two years. Specify that in the board declaration.
+* [Removed] Explicitly calling the `discarded_changes_report` was deprecated because it's always generated now.
+* [Removed] In the `Issue` class, the method `status_id` was deprecated in favour of `status.id`. Removed.
+* [Removed] `status_category_mapping` used to take a type parameter but that was deprecated because we don't need it anymore. Removed now.
+* [Removed] The story point estimation chart used to support a `grouping` but that was deprecated when we changed the type of the chart. Removed.
 * Generally tightened up all the logic around loading statuses, to account for the edge cases introduced by team-managed projects. There will be cases where you'll need to explicitly add a project id to the config and you'll do that as shown. The id won't be needed in most cases so I'd leave it off until the tool complains about needing it.
 ```ruby
 project id: 5 do
@@ -9,7 +24,6 @@ project id: 5 do
 end
 ```
 * Aggregated project sample: Added a WIP chart by parent.
-* [Deprecated] Quite a while ago, we changed the directory where issues would be loaded from but the logic still remained to look in the old location as well as the new. Everyone should be on the new by now so removed that unneeded code.
 
 # v1.5 (April 16, 2024)
 
