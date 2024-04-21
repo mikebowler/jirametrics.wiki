@@ -9,6 +9,7 @@ project id: 5 do
 end
 ```
 * Aggregated project sample: Added a WIP chart by parent.
+* [Deprecated] Quite a while ago, we changed the directory where issues would be loaded from but the logic still remained to look in the old location as well as the new. Everyone should be on the new by now so removed that unneeded code.
 
 # v1.5 (April 16, 2024)
 
