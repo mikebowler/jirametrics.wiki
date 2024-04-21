@@ -27,6 +27,7 @@ end
 * [Aggregated project sample](https://github.com/mikebowler/jirametrics/blob/main/lib/jirametrics/examples/aggregated_project.rb):
   * Added a WIP chart by parent.
   * Added a dependency chart that only shows dependencies that cross boards
+* Remove null fields from the JSON that came back from Jira, before saving them locally. On some instances, this simplistic compression can reduce the JSON file size by half.
 
 # v1.5 (April 16, 2024)
 
