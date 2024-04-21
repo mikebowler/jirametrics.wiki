@@ -1,6 +1,6 @@
 There are a couple of example files in the [examples](https://github.com/mikebowler/jirametrics/tree/main/lib/jirametrics/examples) folder. These are intended to give you ideas of how you might use the tool, not as a finished product.
 
-It's unlikely that these will work exactly for you simply because there is too much variable in Jira instances. For example...
+It's unlikely that these will work exactly for you simply because there is too much variation in Jira instances. For example...
 * There are no link types guaranteed to be in any instance. Not even "Cloned By" is guaranteed to be there.
 * Custom fields can be different across instances, meaning that common field names such as `Sprint` might have a different meaning in a different instance. I've seen this.
 * Priority names are different in every project
@@ -8,7 +8,7 @@ It's unlikely that these will work exactly for you simply because there is too m
 
 This is why everything is so configurable in this tool. You will need to make it work with whatever configuration you have, even when the way your Jira has been configured makes no real sense.
 
-So use these examples for ideas but don't assume that they're already perfect for you. They may not be.
+So use these examples for ideas but don't assume that they're already perfect for you. They probably aren't.
 
 You would use any of them by requiring them from the examples folder and then adding them to your config like this.
 
