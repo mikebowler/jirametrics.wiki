@@ -1,6 +1,6 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
-# v2.0 (not released yet)
+# v2.0 (April 22, 2024)
 
 > [!WARNING]
 > Things that had previously been deprecated but had continued to work, have now been removed.
