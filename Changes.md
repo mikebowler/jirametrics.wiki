@@ -1,5 +1,10 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# v2.0.1 (April 23, 2024)
+
+* Fixed exception in rare case where history has an entry with no items
+* Improved error messages when an issue cannot be parsed. The issue key will now be included in the output.
+
 # v2.0 (April 22, 2024)
 
 > [!WARNING]
