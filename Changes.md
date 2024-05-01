@@ -7,6 +7,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
   * `colors/stalled` has become `stalled_color`
   * `colors/blocked` has become `blocked_color`
 * Added settings: options to the example projects so you can customize settings.
+* Added the setting 'extra_css_filename' so you can customize the CSS of the generated report. Note that this doesn't help with the charts themselves as they aren't customized via CSS.
 
 # v2.0.1 (April 23, 2024)
 
