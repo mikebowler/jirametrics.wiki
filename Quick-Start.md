@@ -90,7 +90,7 @@ For a single board, that's it. It will have pulled the most recent 90 days worth
 
 ---
 
-When you want to add a second board, that goes in the same `config.rb file` so now it might look like this:
+When you want to add a second board, it goes in the same `config.rb file` so now it might look like this:
 
 ```ruby
 require 'jirametrics/examples/standard_project'
