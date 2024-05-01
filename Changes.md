@@ -1,5 +1,13 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# vNext
+
+* Renamed a couple of internal setting names that had never been documented. In theory, this shouldn't break anyone but if you were relying on undocumented behaviour then be aware...
+  * `stalled_threshold` has become `stalled_threshold_days`
+  * `colors/stalled` has become `stalled_color`
+  * `colors/blocked` has become `blocked_color`
+* Added settings: options to the example projects so you can customize settings.
+
 # v2.0.1 (April 23, 2024)
 
 * Fixed exception in rare case where history has an entry with no items
