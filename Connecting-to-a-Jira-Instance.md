@@ -14,7 +14,7 @@ Navigate to https://id.atlassian.com/manage-profile/security/api-tokens and crea
 {
   "url": "https://<your_url>",
   "email": "<your email>",
-  "api_token": "<your_api_key>",
+  "api_token": "<your_api_key>"
 }
 ```
 
@@ -27,7 +27,7 @@ Navigate to your profile in Jira and on the left menu there will be an option to
 ```json
 {
   "url": "https://<your_url>",
-  "personal_access_token": "<your_personal_access_token>",
+  "personal_access_token": "<your_personal_access_token>"
 }
 ```
 
