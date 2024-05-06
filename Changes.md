@@ -2,12 +2,19 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # vNext
 
+* CSS Customization
+  * Added the setting `extra_css_filename` which will specify how to find a CSS file that you have written, so you can override the default styling. Under the project declaration, you can say `settings['extra_css_filename'] = 'extra.css'`
+  * Externalized all colours used in all charts (except the dependency chart) to the CSS, which will make the previous point more useful.
+    * _The dependency chart has its own complications and we haven't figured out yet how we're going to make that customizable._
+    * References to colour names in the description text above the charts has been changed to use colour blocks.
+  * Dark mode is now supported and the report will obey the setting that the operating system uses.
+    * _Except for the dependency report as above. It will remain in light mode all the time until we can fix that._
 * Renamed a couple of internal setting names that had never been documented. In theory, this shouldn't break anyone but if you were relying on undocumented behaviour then be aware...
   * `stalled_threshold` has become `stalled_threshold_days`
-  * `colors/stalled` has become `stalled_color`
-  * `colors/blocked` has become `blocked_color`
-* Added settings: options to the example projects so you can customize settings.
-* Added the setting 'extra_css_filename' so you can customize the CSS of the generated report. Note that this doesn't help with the charts themselves as they aren't customized via CSS.
+  * `colors/stalled` has been removed and replaced with the CSS variable `--stalled-color` that you can customize as above.
+  * `colors/blocked` has been removed and replaced with the CSS variable `--blocked-color` that you can customize as above.
+* Added `settings: options` to the example projects so you can customize settings.
+* Charts now render to the end of the last day in the range, not the beginning. So changes that were made today will show up in a freshly generated report.
 
 # v2.0.1 (April 23, 2024)
 
