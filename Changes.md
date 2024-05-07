@@ -21,6 +21,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
   * Added `settings: options` to the example projects so you can customize settings.
 * Bugs
   * There were a couple of cases where you could make a change in Jira and immediately download a report and the data wouldn't reflect the changes you just made. Fixed.
+  * Bug #24 highlighted a particularly horrible error message. Now have a more reasonable error in that case.
 
 # v2.0.1 (April 23, 2024)
 
