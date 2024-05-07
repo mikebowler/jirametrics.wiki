@@ -10,6 +10,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
   * Dark mode is now supported and the report will obey the setting that the operating system uses.
     * _Except for the dependency report as above. It will remain in light mode all the time until we can fix that._
 * Changed the way we show status names to use a colour swatch instead of drawing them in the colour of the category. The blue of "In Progress" was misleading and appeared to be a link.
+* Daily WIP by age chart now has a better colour set. If you don't like them, you can override those colours.
 * Renamed a couple of internal setting names that had never been documented. In theory, this shouldn't break anyone but if you were relying on undocumented behaviour then be aware...
   * `stalled_threshold` has become `stalled_threshold_days`
   * `colors/stalled` has been removed and replaced with the CSS variable `--stalled-color` that you can customize as above.
