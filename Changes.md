@@ -1,6 +1,6 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
-# vNext
+# v2.1 (Not released yet)
 
 * CSS Customization
   * Added the setting `extra_css_filename` which will specify how to find a CSS file that you have written, so you can override the default styling. Under the project declaration, you can say `settings['extra_css_filename'] = 'extra.css'`
