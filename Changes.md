@@ -9,14 +9,18 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
     * References to colour names in the description text above the charts has been changed to use colour blocks.
   * Dark mode is now supported and the report will obey the setting that the operating system uses.
     * _Except for the dependency report as above. It will remain in light mode all the time until we can fix that._
-* Changed the way we show status names to use a colour swatch instead of drawing them in the colour of the category. The blue of "In Progress" was misleading and appeared to be a link.
-* Daily WIP by age chart now has a better colour set. If you don't like them, you can override those colours.
-* Renamed a couple of internal setting names that had never been documented. In theory, this shouldn't break anyone but if you were relying on undocumented behaviour then be aware...
-  * `stalled_threshold` has become `stalled_threshold_days`
-  * `colors/stalled` has been removed and replaced with the CSS variable `--stalled-color` that you can customize as above.
-  * `colors/blocked` has been removed and replaced with the CSS variable `--blocked-color` that you can customize as above.
-* Added `settings: options` to the example projects so you can customize settings.
-* There were a couple of cases where you could make a change in Jira and immediately download a report and the data wouldn't reflect the changes you just made. Fixed.
+* Changes to colours
+  * Generally tweaked colours to be more consistent
+  * Changed the way we show status names to use a colour swatch instead of drawing them in the colour of the category. The blue of "In Progress" was misleading and appeared to be a link.
+  * Daily WIP by age chart now has completely different colour set. The previous set was functional but not pretty so hopefully you like this set better. If not, you can customize them, as above.
+* Changes to configuration
+  * Renamed a couple of internal setting names that had never been documented. In theory, this shouldn't break anyone but if you were relying on undocumented behaviour then be aware...
+    * `stalled_threshold` has become `stalled_threshold_days`
+    * `colors/stalled` has been removed and replaced with the CSS variable `--stalled-color` that you can customize as above.
+    * `colors/blocked` has been removed and replaced with the CSS variable `--blocked-color` that you can customize as above.
+  * Added `settings: options` to the example projects so you can customize settings.
+* Bugs
+  * There were a couple of cases where you could make a change in Jira and immediately download a report and the data wouldn't reflect the changes you just made. Fixed.
 
 # v2.0.1 (April 23, 2024)
 
