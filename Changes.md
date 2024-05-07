@@ -16,7 +16,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
   * `colors/stalled` has been removed and replaced with the CSS variable `--stalled-color` that you can customize as above.
   * `colors/blocked` has been removed and replaced with the CSS variable `--blocked-color` that you can customize as above.
 * Added `settings: options` to the example projects so you can customize settings.
-* Charts now render to the end of the last day in the range, not the beginning. So changes that were made today will show up in a freshly generated report.
+* There were a couple of cases where you could make a change in Jira and immediately download a report and the data wouldn't reflect the changes you just made. Fixed.
 
 # v2.0.1 (April 23, 2024)
 
