@@ -3,7 +3,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 # v2.1 (Not released yet)
 
 * CSS Customization
-  * Added the setting `extra_css_filename` which will specify how to find a CSS file that you have written, so you can override the default styling. Under the project declaration, you can say `settings['extra_css_filename'] = 'extra.css'`
+  * Added the setting `include_css` which will specify how to find a CSS file that you have written, so you can override the default styling. Under the project declaration, you can say `settings['include_css'] = 'extra.css'`
   * Externalized all colours used in all charts (except the dependency chart) to the CSS, which will make the previous point more useful.
     * _The dependency chart has its own complications and we haven't figured out yet how we're going to make that customizable._
     * References to colour names in the description text above the charts has been changed to use colour blocks.
