@@ -1,6 +1,6 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
-# v2.1 (Not released yet)
+# v2.1 (May 7, 2024)
 
 * CSS Customization
   * Added the setting `include_css` which will specify how to find a CSS file that you have written, so you can override the default styling. Under the project declaration, you can say `settings['include_css'] = 'extra.css'`
