@@ -379,3 +379,5 @@ project name: 'foo' do
   setting['include_css'] = './my_custom_css.css'
 end
 ```
+
+One caveat is that the dependency report is currently not configurable. This is a limitation of the tool we currently use to generate that report.
