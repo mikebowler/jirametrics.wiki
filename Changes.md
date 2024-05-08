@@ -1,5 +1,9 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# vNext
+
+* Aging Work Table: When an aging cutoff is in use, it's now more visible and obvious
+
 # v2.1.1 (May 8, 2024)
 
 * v2.1 had a packaging problem that didn't get caught before it was deployed. The symptom is that the tool would throw an exception on load and not run at all. Fixed in 2.1.1 and a new step added to our testing process to make sure that doesn't happen again.
