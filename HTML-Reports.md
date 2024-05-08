@@ -365,3 +365,17 @@ dependency_chart do
   end
 end
 ```
+
+## Styling the report
+
+Out of the box, the report supports light mode and dark mode. It will obey whatever the Operating System tells it about whether you're in light mode or dark mode and will adjust accordingly. There is nothing you need to configure to make this happen.
+
+If you decide that you want to customize the colours or general styling then you can override the [default CSS](https://github.com/mikebowler/jirametrics/blob/main/lib/jirametrics/html/index.css) by creating your own CSS file that will be loaded after the default one. This site is not a tutorial on CSS so all I'll say is that the colours we use are set in CSS variables and you can easily override them.
+
+Inside your project declaration, you'll want to add a setting for `include_css`, where you specify the filename of your custom css.
+
+```ruby
+project name: 'foo' do
+  setting['include_css'] = './my_custom_css.css'
+end
+```
