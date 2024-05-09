@@ -2,7 +2,9 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # vNext
 
-* Aging Work Table: When an aging cutoff is in use, it's now more visible and obvious
+* Aging Work Table: 
+  * When an aging cutoff is in use, it's now more visible and obvious
+  * Header and description text wasn't overridable. It is now.
 
 # v2.1.1 (May 8, 2024)
 
