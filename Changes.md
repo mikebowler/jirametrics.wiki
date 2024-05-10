@@ -1,7 +1,7 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
 # vNext
-
+* Daily WIP charts now have the ability to show trend lines. Daily WIP by age now has one shown by default.
 * Aging Work Table: 
   * When an aging cutoff is in use, it's now more visible and obvious
   * Header and description text wasn't overridable. It is now.
