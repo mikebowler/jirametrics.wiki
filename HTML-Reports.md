@@ -32,6 +32,7 @@ file do
     aging_work_table 'Highest'
     daily_wip_by_age_chart
     daily_wip_by_blocked_stalled_chart
+    daily_wip_by_parent
 
     # Reports about expedited work
     expedited_chart 'Highest'
@@ -207,6 +208,14 @@ daily_wip_by_blocked_stalled_chart
 ```
 
 <img width="1433" alt="Screen Shot 2022-09-18 at 10 26 27 AM" src="https://user-images.githubusercontent.com/1743195/190920668-8c8ee505-32b6-4331-a7a0-466f4aa5c16c.png">
+
+## Daily WIP by Parent
+
+Grouping the WIP by the parent ticket. This is useful to see if we're focused on more strategic goals (small number of epics) or whether our focus is scattered.
+
+```ruby
+daily_wip_by_parent
+```
 
 ## Custom Daily WIP charts
 
