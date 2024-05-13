@@ -5,6 +5,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 * Aging Work Table: 
   * When an aging cutoff is in use, it's now more visible and obvious
   * Header and description text wasn't overridable. It is now.
+* Daily WIP by parent has been an example of how to create a chart for a while. It's proven to be generally useful enough that it's now a built-in chart. Add it with `daily_wip_by_parent`
 
 # v2.1.1 (May 8, 2024)
 
