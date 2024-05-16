@@ -1,6 +1,7 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
-# vNext
+# v2.2 (May 16, 2024)
+
 * Daily WIP charts now have the ability to show trend lines. Daily WIP by age now has one shown by default.
 * Aging Work Table: 
   * When an aging cutoff is in use, it's now more visible and obvious
@@ -10,9 +11,8 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # v2.1.1 (May 8, 2024)
 
-* v2.1 had a packaging problem that didn't get caught before it was deployed. The symptom is that the tool would throw an exception on load and not run at all. Fixed in 2.1.1 and a new step added to our testing process to make sure that doesn't happen again.
-
-# v2.1 (May 7, 2024)
+> [!NOTE]
+Where's v2.1? It had a packaging problem that didn't get caught before it was deployed. The symptom is that the tool would throw an exception on load and not run at all, so it was unusable and we've removed it. v2.1.1 fixes all of that and is what we'd intended to deploy as v2.1.0. We've also added a new step to our testing process to ensure this doesn't happen again.
 
 * CSS Customization
   * Added the setting `include_css` which will specify how to find a CSS file that you have written, so you can override the default styling. Under the project declaration, you can say `settings['include_css'] = 'extra.css'`
