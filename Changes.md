@@ -1,5 +1,9 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# v2.2.1 (May 16, 2024)
+
+* Fixed exception when description_text was set to nil on a chart
+
 # v2.2 (May 16, 2024)
 
 * Daily WIP charts now have the ability to show trend lines. Daily WIP by age now has one shown by default.
