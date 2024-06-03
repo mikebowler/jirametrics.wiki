@@ -3,6 +3,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 # vNext
 
 * Renamed `story_point_accuracy_chart` to `estimate_accuracy_chart` to more accurately capture what it does; it's not just story points. The old name will continue to work for now but has been deprecated and you'll get a warning.
+* Explicitly force all files to be loaded in UTF-8 to fix a reported bug happening on JRuby.
 
 # v2.2.1 (May 16, 2024)
 
