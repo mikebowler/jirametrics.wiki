@@ -1,5 +1,9 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# vNext (not released)
+
+* The unit tests have never worked reliably on JRuby due to differences between JRuby and MRI (what we develop on). Fixed all the inconsistencies so that unit tests now work reliably on both MRI and JRuby.
+
 # v2.3 (June 3, 2024)
 
 * Renamed `story_point_accuracy_chart` to `estimate_accuracy_chart` to more accurately capture what it does; it's not just story points. The old name will continue to work for now but has been deprecated and you'll get a warning.
