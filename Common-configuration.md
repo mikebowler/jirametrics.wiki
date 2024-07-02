@@ -19,8 +19,16 @@ Exporter.configure do
     # All the jira specific configuration for this project is in this block. 
     # It will apply to all file sections.
     download do
-      board_ids 1
+      rolling_date_count 90
     end
+
+    board id: 1 do
+      cycletime do
+        start_at first_time_in_status_category('In Progress')
+        stop_at still_in_status_category('Done')
+      end
+    end
+
 
     # All the configuration for one specific output file. There may be multiple file sections.
     file do
@@ -137,7 +145,14 @@ The **rolling_date_count** indicates how many days back we're looking for files.
 ```ruby
 download do
   rolling_date_count 90
-  board_ids 1
+end
+
+board id: 1 do
+  cycletime do
+    start_at first_time_in_status_category('In Progress')
+    stop_at still_in_status_category('Done')
+  end
+  expedited_priority_names 'Critical', 'Highest', 'Immediate Gating'
 end
 ```
 
