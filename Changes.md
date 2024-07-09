@@ -3,6 +3,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 # vNext (not released)
 
 * The unit tests have never worked reliably on JRuby due to differences between JRuby and MRI (what we develop on). Fixed all the inconsistencies so that unit tests now work reliably on both MRI and JRuby.
+* Fixed bug where blocked and stalled were not being reported correctly in some cases.
 
 # v2.3 (June 3, 2024)
 
