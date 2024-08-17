@@ -1,6 +1,6 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
-# vNext (not released)
+# v2.4 (August 16, 2024)
 
 * The unit tests have never worked reliably on JRuby due to differences between JRuby and MRI (what we develop on). Fixed all the inconsistencies so that unit tests now work reliably on both MRI and JRuby.
 * Fixed bug where blocked and stalled were not being reported correctly in some cases.
