@@ -3,6 +3,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 # vNext
 
 * Better error messages in the case where `settings['customfield_parent_links']` does not point to the correct field.
+* Fixed exceptions when loading a scrum board that has no sprints.
 
 # v2.4 (August 16, 2024)
 
