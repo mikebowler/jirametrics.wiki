@@ -49,6 +49,8 @@ standard_project name: 'Sample',
 | `ignore_issues` | It's common that we want to exclude some specific issues from the report because they're outliers and they skew the data in undesirable ways. This is a list of ids to exclude. Example: `ignore_issues: ['ABC123' ,'ABC456']` |
 | `starting_status` | While it's highly undesirable to move items back to the backlog, some teams have to do that and so the tool accommodates it. This status is the one that is considered the starting point. If we move back to this, we consider it in the backlog and not started. If we don't specify this parameter and this is a kanban board, then we use whatever statuses have been configured as `backlog` for that. Sprint boards don't have this concept. |
 | `status_category_mappings` | Allows you to specify extra statuses that have been deleted from Jira |
+| `rolling_date_count` | Set the number of days of history we want to look at |
+| `no_earlier_than` | Restrict how far back we go by specifying one date |
 
 The value passed into `boards` is a little more complicated. It might be `:default` which assumes that we start the item when it enters the `In Progress` status category and stop it when it crosses into the `Done` status category. You might think that all boards would be configured that way and yet we find that only about half the boards we work with, do that.
 
