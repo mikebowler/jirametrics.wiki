@@ -4,6 +4,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 * Better error messages in the case where `settings['customfield_parent_links']` does not point to the correct field.
 * Fixed exceptions when loading a scrum board that has no sprints.
+* Added `no_earlier_than` option in `download` block. This is helpful when there were some big changes in the way we worked and we want to ignore all data before a specific date. This can be used together with `rolling_date_count` or by itself. Standard project has also been updated to accept this.
 
 # v2.4 (August 16, 2024)
 
