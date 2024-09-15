@@ -234,6 +234,7 @@ end
 | 'ignore_ssl_errors' | true to ignore the SSL errors that are common with self-signed certificates |
 | 'intercept_jql' | Pass a lambda that can make changes to the JQL before it's executed. If you have to use this then your Jira instance is pretty poorly configured. It's here because we have to work with instances that are. |
 | 'customfield_parent_links' | A list of custom_field ids that link to parent keys. If you're using Jira Advanced Roadmap then parent relationships will be set up with a custom field and this is how you set it up. |
+| 'expedited_priority_names' | An array of priorities that will be considered to be expedited. ie ['Highest', 'Critical'] |
 
 ### Anonymization
 
