@@ -12,6 +12,10 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
   * Now excludes `cloned by` that everyone was manually excluding anyway.
   * Now properly uses the calculated `done` rather than looking at status category.
   * `standard_project` and `aggregated_projects` now build on the new defaults.
+* More reasonable defaults in settings. As above, these can be overridden if you don't like the defaults.
+  * `"blocked_link_text"` now defaults to `["is blocked by"]`
+* `expedited_priority_names` has been deprecated on the board block. Now set it through `settings['expedited_priority_names']`
+
 
 # v2.4 (August 16, 2024)
 
