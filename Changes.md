@@ -6,6 +6,10 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 * Fixed exceptions when loading a scrum board that has no sprints.
 * Added `no_earlier_than` option in `download` block. This is helpful when there were some big changes in the way we worked and we want to ignore all data before a specific date. This can be used together with `rolling_date_count` or by itself.
 * `standard_project` now accepts `rolling_date_count` and `no_earlier_than` options.
+* The dependency chart in both `standard_project` and `aggregated_project` now share base defaults. 
+  * Less noisy in terms of console output.
+  * Now excludes any link where both ends are already closed.
+  * Now properly uses the calculated `done` rather than looking at status category.
 
 # v2.4 (August 16, 2024)
 
