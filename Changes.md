@@ -9,6 +9,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 * Provided more reasonable defaults for `DependencyChart`. Everything is still configurable if you don't like the defaults. 
   * Less noisy in terms of console output.
   * Now excludes any link where both ends are already closed.
+  * Now excludes `cloned by` that everyone was manually excluding anyway.
   * Now properly uses the calculated `done` rather than looking at status category.
   * `standard_project` and `aggregated_projects` now build on the new defaults.
 
