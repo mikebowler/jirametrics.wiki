@@ -48,7 +48,7 @@ standard_project name: 'Sample',
 | `boards` | This is a hash of key/value pairs where the keys are the board ids and the values tell `jirametrics` how to determine the start and end points of every item passing through. Examples of this below. |
 | `ignore_issues` | It's common that we want to exclude some specific issues from the report because they're outliers and they skew the data in undesirable ways. This is a list of ids to exclude. Example: `ignore_issues: ['ABC123' ,'ABC456']` |
 | `starting_status` | While it's highly undesirable to move items back to the backlog, some teams have to do that and so the tool accommodates it. This status is the one that is considered the starting point. If we move back to this, we consider it in the backlog and not started. If we don't specify this parameter and this is a kanban board, then we use whatever statuses have been configured as `backlog` for that. Sprint boards don't have this concept. |
-| `status_category_mappings` | Allows you to specify extra statuses that have been deleted from Jira |
+| `status_category_mappings` | Allows you to specify extra statuses that have been deleted from Jira. Takes a hash of key/value pairs where the key is the status name and the value is the category. |
 | `rolling_date_count` | Set the number of days of history we want to look at |
 | `no_earlier_than` | Restrict how far back we go by specifying one date |
 
