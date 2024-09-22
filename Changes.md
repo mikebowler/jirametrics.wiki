@@ -1,6 +1,6 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
-# v2.5pre1
+# v2.5 (September 22, 2024)
 
 * Better error messages in the case where `settings['customfield_parent_links']` does not point to the correct field.
 * Fixed exceptions when loading a scrum board that has no sprints.
