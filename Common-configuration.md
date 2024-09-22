@@ -12,6 +12,9 @@ Exporter.configure do
   # jira_config sets the name of the configuration file with jira specific authentication
   jira_config 'improvingflow.json'
 
+  # Specify the timezone that you want the report to use.
+  timezone_offset '-08:00'
+
   project do
     # the prefix that will be used for all generated files
     file_prefix 'sample'
@@ -63,6 +66,7 @@ Putting an x in front of project will cause that project to be ignored.
 Exporter.configure do
   target_path 'target'
   jira_config 'improvingflow.json'
+  timezone_offset '-08:00'
 
   project do
     # ... project 1 ...
@@ -97,6 +101,9 @@ Exporter.configure do
   end
 end
 ```
+
+> [!NOTE] 
+If you don't specify a `timezone_offset` then the report will all be generated in UTC, which is almost certainly not what you want. Why wouldn't we just default to the timezone of the machine that's running the report? We've found in practice that it's quite common for organizations to be spread across timezones and therefore it's common that the person running the report may be in a different timezone from the person reading it. Forcing it to a known timezone, removes that ambiguity.
 
 ## Project configuration ##
 
