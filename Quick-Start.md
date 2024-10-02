@@ -68,6 +68,9 @@ Now we're ready to run the tool. From the command line, run:
 jirametrics go
 ```
 
+> [!TIP]
+> The most common error at this point is one about a missing status. If you get that, see the [FAQ](https://github.com/mikebowler/jirametrics/wiki/FAQ).
+
 Assuming everything ran successfully, you should see output that looks something like this. You may have more lines depending on how much data is being pulled. The board I'm using for testing has very little data in it.
 
 ```
