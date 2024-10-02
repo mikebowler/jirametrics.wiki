@@ -1,6 +1,6 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
-# vNext (unknown)
+# v2.6 (October 2, 2024)
 
 * When a status can't be found, it now just dumps a warning, rather than blowing up. See Q1 in the [FAQ](https://github.com/mikebowler/jirametrics/wiki/FAQ). This has been a source of frustration for many people just starting out with the tool so we're trying to get some more reasonable default behaviour.
 * There is a new `Issue.flow_efficiency_numbers` method that is a first step towards visualizing flow efficiency. Note that none of the charts currently make use of this. See this article for [an introduction to flow efficiency](https://improvingflow.com/2024/07/06/flow-efficiency.html).
