@@ -2,7 +2,7 @@ Changes that affect behaviour or expected functionality will be listed here. Thi
 
 # v2.6 (October 2, 2024)
 
-* When a status can't be found, it now just dumps a warning, rather than blowing up. See Q1 in the [FAQ](https://github.com/mikebowler/jirametrics/wiki/FAQ). This has been a source of frustration for many people just starting out with the tool so we're trying to get some more reasonable default behaviour.
+* When a status can't be found, it now just dumps a warning, rather than blowing up. See Q1 in the [FAQ](https://github.com/mikebowler/jirametrics/wiki/FAQ). This has been a source of frustration for many people so we're trying to get some more reasonable default behaviour. Note that you still want to fix it but now you'll see all the missing statuses at once instead of getting one each time.
 * There is a new `Issue.flow_efficiency_numbers` method that is a first step towards visualizing flow efficiency. Note that none of the charts currently make use of this. See this article for [an introduction to flow efficiency](https://improvingflow.com/2024/07/06/flow-efficiency.html).
 * By default, we assume that `flagged` means blocked but not all teams use the flag for that purpose. Added new setting to change that behaviour: `settings['flagged_means_blocked'] = false`.
 
