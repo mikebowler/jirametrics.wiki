@@ -1,5 +1,10 @@
 Changes that affect behaviour or expected functionality will be listed here. This does not list all commits - refer to git log for that.
 
+# vNext
+
+* Fixed misleading usage information when running `jirametrics` with no options.
+* Fixed deprecated warning that would display if an unknown option was given to `jirametrics`
+
 # v2.6 (October 2, 2024)
 
 * When a status can't be found, it now just dumps a warning, rather than blowing up. See Q1 in the [FAQ](https://github.com/mikebowler/jirametrics/wiki/FAQ). This has been a source of frustration for many people so we're trying to get some more reasonable default behaviour. Note that you still want to fix it but now you'll see all the missing statuses at once instead of getting one each time.
