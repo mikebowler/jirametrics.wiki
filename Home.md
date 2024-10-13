@@ -33,6 +33,7 @@ At a high level, the steps to use this are as follows.
 | go | Same as calling download, followed by export. It's just a shorter way to do it all at once. |
 | download | Download all the data from Jira |
 | export | Generate the respective output files. These could be CSV's or HTML reports, as specified in the configuration |
+| info | Dump information about a specific issue to the terminal. This is really intended as a debugging tool for the developers but we're making it accessible for everyone. Usage: `jirametrics info ABC-123`. Requires v2.7
 
 ## Options
 
